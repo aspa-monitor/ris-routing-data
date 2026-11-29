@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-29T20:45:00+05:30",
+  "as_of": "2026-11-29T21:50:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-11-29 19:45 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-11-29 21:30 IST",
     "collector_sources": [
       "rrc00_AS7018",
       "rrc00_AS3549",
@@ -23,48 +23,62 @@
     "note": null,
     "region": "Northern America",
     "collector_location": "Amsterdam (multihop)",
-    "bview_url": "https://data.ris.ripe.net/rrc00/2026.11/bview.20261129.0800.gz",
-    "bview_time": "2026-11-29T13:30:00+05:30",
-    "bview_routes": 1074040
+    "bview_url": "https://data.ris.ripe.net/rrc00/2026.11/bview.20261129.1600.gz",
+    "bview_time": "2026-11-29T21:30:00+05:30",
+    "bview_routes": 1073914
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc00/2026.11/updates.20261129.1415.gz",
-    "last_file": "https://data.ris.ripe.net/rrc00/2026.11/updates.20261129.1510.gz",
-    "files": 12,
+    "first_file": "https://data.ris.ripe.net/rrc00/2026.11/updates.20261129.1600.gz",
+    "last_file": "https://data.ris.ripe.net/rrc00/2026.11/updates.20261129.1615.gz",
+    "files": 4,
     "missing_files": [],
     "stats": {
-      "withdrawals": 1811,
-      "announce_replace": 15912,
-      "announce_new_prefix": 1785,
-      "announce_duplicate": 420,
-      "files": 12
+      "withdrawals": 712,
+      "announce_replace": 2985,
+      "announce_new_prefix": 750,
+      "announce_duplicate": 111,
+      "files": 4
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-11-29T13:30:00+05:30",
+    "compared_at": "2026-11-29T21:30:00+05:30",
+    "routes_built": 1073914,
+    "routes_bview": 1073914,
+    "identical": 1073914,
+    "identical_pct": 100.0,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 4.3,
-    "apply_updates_run": 15.8,
-    "write": 11.4,
-    "save_state": 1.5,
-    "total": 79.5
+    "download_updates_self_check": 4.3,
+    "apply_updates_self_check": 14.3,
+    "load_bview": 175.0,
+    "download_updates_run": 2.2,
+    "apply_updates_run": 6.4,
+    "write": 18.0,
+    "save_state": 2.4,
+    "total": 336.1
   },
-  "generated_at": "2026-11-29T20:52:24+05:30",
+  "generated_at": "2026-11-29T21:56:42+05:30",
   "counts": {
-    "routes": 1073880,
+    "routes": 1073952,
     "routes_by_session": {
-      "208.51.134.248 (IPv4)": 1073880
+      "208.51.134.248 (IPv4)": 1073952
     },
-    "unique_raw_paths": 130494,
-    "unique_clean_paths": 120120,
-    "origin_asns": 79080,
-    "adjacencies": 115925,
-    "asns_with_observed_upstream": 79665,
-    "routes_with_any_flag": 589
+    "unique_raw_paths": 130479,
+    "unique_clean_paths": 120111,
+    "origin_asns": 79074,
+    "adjacencies": 115915,
+    "asns_with_observed_upstream": 79660,
+    "routes_with_any_flag": 588
   },
   "flags": {
     "as_set": {
@@ -76,8 +90,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 111,
-      "routes": 417
+      "paths": 110,
+      "routes": 416
     },
     "private": {
       "paths": 0,
@@ -103,19 +117,19 @@
   "path_length_by_routes": {
     "1": 724,
     "2": 3067,
-    "3": 169636,
-    "4": 485135,
-    "5": 324707,
-    "6": 74691,
-    "7": 12225,
-    "8": 2986,
+    "3": 169632,
+    "4": 485132,
+    "5": 324739,
+    "6": 74794,
+    "7": 12175,
+    "8": 2980,
     "9": 654,
     "10": 52,
     "11": 3
   },
   "files_bytes": {
-    "routes.tsv.gz": 14869193,
-    "paths.tsv.gz": 3362786,
-    "adjacency.tsv.gz": 598838
+    "routes.tsv.gz": 14870011,
+    "paths.tsv.gz": 3362542,
+    "adjacency.tsv.gz": 598795
   }
 }
