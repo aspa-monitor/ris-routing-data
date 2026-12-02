@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-02T06:00:00+05:30",
+  "as_of": "2026-12-02T06:45:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2026-12-02 05:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2026-12-02 06:00 IST",
     "collector_sources": [
       "route-views.napafrica_AS37468",
       "route-views.napafrica_AS30844"
@@ -26,58 +26,44 @@
     "bview_routes": 1334392
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261202.0000.bz2",
-    "last_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261202.0015.bz2",
-    "files": 2,
+    "first_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261202.0030.bz2",
+    "last_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261202.0100.bz2",
+    "files": 3,
     "missing_files": [],
     "stats": {
-      "withdrawals": 1104,
-      "announce_new_prefix": 1190,
-      "announce_replace": 7656,
-      "announce_duplicate": 2880,
-      "files": 2
+      "withdrawals": 1758,
+      "announce_duplicate": 6950,
+      "announce_new_prefix": 1644,
+      "announce_replace": 11294,
+      "files": 3
     },
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-01T21:30:00+05:30",
-    "compared_at": "2026-12-02T05:30:00+05:30",
-    "routes_built": 1334392,
-    "routes_bview": 1334392,
-    "identical": 1334390,
-    "identical_pct": 99.9999,
-    "only_in_built": 0,
-    "only_in_bview": 0,
-    "path_differs": 2,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 1.5,
-    "apply_updates_self_check": 5.7,
-    "load_bview": 81.9,
-    "download_updates_run": 1.2,
-    "apply_updates_run": 3.9,
-    "write": 12.5,
-    "save_state": 2.0,
-    "total": 175.4
+    "download_updates_run": 1.5,
+    "apply_updates_run": 7.1,
+    "write": 14.9,
+    "save_state": 2.1,
+    "total": 59.5
   },
-  "generated_at": "2026-12-02T06:07:42+05:30",
+  "generated_at": "2026-12-02T06:57:35+05:30",
   "counts": {
-    "routes": 1334478,
+    "routes": 1334364,
     "routes_by_session": {
-      "196.60.8.215 (IPv4)": 1079097,
-      "2001:43f8:6d0::215 (IPv6)": 255381
+      "196.60.8.215 (IPv4)": 1079155,
+      "2001:43f8:6d0::215 (IPv6)": 255209
     },
-    "unique_raw_paths": 169250,
-    "unique_clean_paths": 155269,
-    "origin_asns": 86808,
-    "adjacencies": 134108,
-    "asns_with_observed_upstream": 87073,
-    "routes_with_any_flag": 981
+    "unique_raw_paths": 169069,
+    "unique_clean_paths": 155108,
+    "origin_asns": 86639,
+    "adjacencies": 133926,
+    "asns_with_observed_upstream": 86907,
+    "routes_with_any_flag": 980
   },
   "flags": {
     "as_set": {
@@ -89,12 +75,12 @@
       "routes": 0
     },
     "loop": {
-      "paths": 155,
+      "paths": 154,
       "routes": 626
     },
     "private": {
-      "paths": 43,
-      "routes": 137
+      "paths": 42,
+      "routes": 136
     },
     "reserved": {
       "paths": 18,
@@ -116,20 +102,20 @@
   "path_length_by_routes": {
     "1": 321,
     "2": 102666,
-    "3": 553199,
-    "4": 476548,
-    "5": 159318,
-    "6": 31688,
-    "7": 8019,
-    "8": 2373,
-    "9": 318,
+    "3": 553123,
+    "4": 476519,
+    "5": 159357,
+    "6": 31648,
+    "7": 8010,
+    "8": 2375,
+    "9": 317,
     "10": 23,
     "11": 4,
     "26": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 13039745,
-    "paths.tsv.gz": 4264461,
-    "adjacency.tsv.gz": 723779
+    "routes.tsv.gz": 13037844,
+    "paths.tsv.gz": 4261158,
+    "adjacency.tsv.gz": 723138
   }
 }
