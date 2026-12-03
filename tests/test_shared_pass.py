@@ -150,6 +150,13 @@ class ConfigTest(unittest.TestCase):
             if "region" in s:
                 self.assertIn(s["region"], M49_SUBREGIONS, s)
 
+    def test_feed_marker_is_partial_or_absent(self):
+        cfg = tomllib.loads(Path("config/pipeline.toml").read_text())
+        for s in cfg["sources"]:
+            self.assertIn(s.get("feed", "full"), ("full", "partial"), s)
+            if s.get("feed") == "partial":
+                self.assertTrue(s.get("note"), s)  # the portal shows why it is partial
+
 
 class ManifestTest(unittest.TestCase):
     def _snap(self, root, name, source):
@@ -166,7 +173,7 @@ class ManifestTest(unittest.TestCase):
             root = Path(d)
             a = self._snap(root, "rrc00_AS7018", {"collector": "rrc00", "peer_asn": 7018,
                                                  "display_name": "AT&T", "collector_location": "Amsterdam",
-                                                 "note": "A note.", "region": "Northern America"})
+                                                 "note": "A note.", "region": "Northern America", "feed": "partial"})
             b = self._snap(root, "rrc06_AS2497", {"collector": "rrc06", "peer_asn": 2497})  # older meta
             m = package([a, b], root / "dist", root / "latest")
         self.assertEqual(m["schema_version"], 1)
@@ -177,6 +184,8 @@ class ManifestTest(unittest.TestCase):
         self.assertEqual(first["region"], "Northern America")
         self.assertNotIn("note", second)
         self.assertNotIn("region", second)
+        self.assertEqual(first["feed"], "partial")
+        self.assertNotIn("feed", second)
         self.assertNotIn("collector_location", second)
 
     def test_removed_source_leaves_no_meta(self):

@@ -54,6 +54,10 @@ location = "Ashburn (Equinix)"
 archive = "routeviews"
 location = "Johannesburg (NAPAfrica)"
 
+[collectors."route-views2"]
+archive = "routeviews"
+location = "Eugene, Oregon (multihop)"
+
 [collectors."route-views8"]
 archive = "routeviews"
 location = "Eugene, Oregon (multihop)"
@@ -189,3 +193,25 @@ display_name = "Deutsche Telekom"
 region = "Western Europe"
 # Separate sessions per address family; its IPv6 table is a little smaller than most (~228k, Nov 2026).
 peer_ips = ["80.249.209.211", "2001:7f8:1::a500:3320:1"]
+
+# Research and education networks: partial feeds by design (they send only R&E routes), so they
+# carry feed = "partial" and the portal treats "no route via this peer" as normal for them.
+[[sources]]
+collector = "route-views8"
+peer_asn = 20965           # GEANT (European research and education backbone)
+display_name = "GÉANT"
+region = "Western Europe"
+feed = "partial"
+note = "Research network: sends only research and education routes (about 18k IPv4 and 6.5k IPv6), not a full table."
+# GEANT has two identical IPv4 and two IPv6 sessions here; one of each is enough.
+peer_ips = ["62.40.96.16", "2001:798:aa:1::8"]
+
+[[sources]]
+collector = "route-views2"
+peer_asn = 11537           # Internet2 (US research and education network)
+display_name = "Internet2"
+region = "Northern America"
+feed = "partial"
+note = "Research network: sends only research and education routes (about 24k IPv4), not a full table. IPv4 only here."
+# Its IPv6 session is on route-views5 only, so IPv6 is not taken (Dec 2026).
+peer_ips = ["163.253.3.14"]

@@ -27,6 +27,8 @@ Each source is one peer AS on one collector, named `<collector>_AS<peer>` (`conf
 | `rrc26_AS200612` | Gulf Bridge International (Middle East) | IPv4 + IPv6 |
 | `rrc01_AS3257` | GTT Communications | IPv4 + IPv6 |
 | `rrc03_AS3320` | Deutsche Telekom | IPv4 + IPv6 |
+| `route-views8_AS20965` | GÉANT (research network, partial feed) | IPv4 + IPv6 |
+| `route-views2_AS11537` | Internet2 (research network, partial feed) | IPv4 only |
 | `route-views.eqix_AS6939` | Hurricane Electric | IPv4 + IPv6 |
 | `route-views.napafrica_AS37468` | Angola Cables | IPv4 + IPv6 |
 | `route-views.napafrica_AS30844` | Liquid Telecom | IPv4 + IPv6 |
@@ -36,7 +38,7 @@ Each source is one peer AS on one collector, named `<collector>_AS<peer>` (`conf
 `rrc00` and `rrc25` are RIPE's multihop collectors in Amsterdam (peers connect to them over the Internet from
 anywhere); `rrc01` is at LINX / LONAP in London, `rrc03` at AMS-IX / NL-IX in Amsterdam, `rrc06` at DIX-IE / JPIX in Tokyo and `rrc23` at Equinix Singapore
 and `rrc26` at UAE-IX in Dubai (`[collectors]` in the config). The `route-views*` collectors are RouteViews: `route-views.eqix` at Equinix
-Ashburn, `route-views.napafrica` at NAPAfrica Johannesburg, and `route-views8`, multihop in Eugene, Oregon.
+Ashburn, `route-views.napafrica` at NAPAfrica Johannesburg, `route-views2` and `route-views8`, both multihop in Eugene, Oregon.
 Hurricane Electric and Liquid are taken from RouteViews because on RIS collectors they send only part of their
 table (HE ~170k IPv4 peering routes, Liquid ~4k). Cogent's only full feed is on `route-views8`.
 Read the list of sources from
@@ -61,7 +63,9 @@ Each `sources[]` entry also has `display_name` (short peer name, e.g. `AT&T`) an
 only: fall back to the collector and peer AS if either is missing. Some sources also have `note`, one plain-text
 sentence of context (absent when there is none). Each source also has `region`, the UN M49 sub-region
 where the peer's network mainly operates (its home market, not the collector's location), e.g. `Northern America`
-or `Southern Asia`; it is optional too. The same fields are in each `meta.json` `source`.
+or `Southern Asia`; it is optional too. `feed` is `partial` for sources that by design send only part of the
+table (research networks: only research and education routes); for these, no route via the peer is normal.
+It is absent for full-table sources. The same fields are in each `meta.json` `source`.
 
 ## Files
 - `routes.tsv.gz`: afi, prefix, peer_ip, peer_asn, path_id, origin_asn, communities, otc, aggr_asn, aggr_ip, atomic, timestamp (last change)
