@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03T23:45:00+05:30",
+  "as_of": "2026-12-04T00:45:00+05:30",
   "run": {
     "mode": "continue",
-    "reason": "saved state as of 2026-12-03 22:45 IST",
+    "reason": "saved state as of 2026-12-03 23:45 IST",
     "collector_sources": [
       "route-views.eqix_AS6939"
     ]
@@ -26,15 +26,15 @@
     "bview_routes": 1353654
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views.eqix/bgpdata/2026.12/UPDATES/updates.20261203.1715.bz2",
-    "last_file": "https://archive.routeviews.org/route-views.eqix/bgpdata/2026.12/UPDATES/updates.20261203.1800.bz2",
+    "first_file": "https://archive.routeviews.org/route-views.eqix/bgpdata/2026.12/UPDATES/updates.20261203.1815.bz2",
+    "last_file": "https://archive.routeviews.org/route-views.eqix/bgpdata/2026.12/UPDATES/updates.20261203.1900.bz2",
     "files": 4,
     "missing_files": [],
     "stats": {
-      "announce_replace": 165007,
-      "withdrawals": 24018,
-      "announce_new_prefix": 24342,
-      "announce_duplicate": 7944,
+      "announce_new_prefix": 40884,
+      "announce_replace": 163578,
+      "announce_duplicate": 4892,
+      "withdrawals": 40701,
       "files": 4
     },
     "applied": true
@@ -45,25 +45,25 @@
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 3.0,
-    "apply_updates_run": 9.2,
-    "write": 14.0,
-    "save_state": 2.1,
-    "total": 34.2
+    "download_updates_run": 1.7,
+    "apply_updates_run": 5.2,
+    "write": 9.1,
+    "save_state": 1.7,
+    "total": 21.9
   },
-  "generated_at": "2026-12-03T23:56:41+05:30",
+  "generated_at": "2026-12-04T00:55:18+05:30",
   "counts": {
-    "routes": 1353257,
+    "routes": 1353440,
     "routes_by_session": {
-      "2001:504:0:2::6939:1 (IPv6)": 253094,
-      "206.126.236.37 (IPv4)": 1100163
+      "2001:504:0:2::6939:1 (IPv6)": 253279,
+      "206.126.236.37 (IPv4)": 1100161
     },
-    "unique_raw_paths": 159127,
-    "unique_clean_paths": 145692,
-    "origin_asns": 86675,
-    "adjacencies": 133574,
-    "asns_with_observed_upstream": 86974,
-    "routes_with_any_flag": 815
+    "unique_raw_paths": 159102,
+    "unique_clean_paths": 145695,
+    "origin_asns": 86739,
+    "adjacencies": 133612,
+    "asns_with_observed_upstream": 87037,
+    "routes_with_any_flag": 817
   },
   "flags": {
     "as_set": {
@@ -75,12 +75,12 @@
       "routes": 0
     },
     "loop": {
-      "paths": 138,
+      "paths": 139,
       "routes": 536
     },
     "private": {
-      "paths": 35,
-      "routes": 64
+      "paths": 36,
+      "routes": 66
     },
     "reserved": {
       "paths": 10,
@@ -101,19 +101,19 @@
   },
   "path_length_by_routes": {
     "1": 290,
-    "2": 343985,
-    "3": 620808,
-    "4": 297920,
-    "5": 74071,
-    "6": 12495,
-    "7": 2951,
+    "2": 344132,
+    "3": 621542,
+    "4": 297298,
+    "5": 74088,
+    "6": 12398,
+    "7": 2956,
     "8": 694,
-    "9": 42,
+    "9": 41,
     "10": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 13764379,
-    "paths.tsv.gz": 3933016,
-    "adjacency.tsv.gz": 712822
+    "routes.tsv.gz": 13765912,
+    "paths.tsv.gz": 3931929,
+    "adjacency.tsv.gz": 712883
   }
 }
