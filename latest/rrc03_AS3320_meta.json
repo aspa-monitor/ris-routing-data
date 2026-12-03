@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-03T20:45:00+05:30",
+  "as_of": "2026-12-03T21:55:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-03 19:45 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-03 21:30 IST",
     "collector_sources": [
       "rrc03_AS6453",
       "rrc03_AS3320"
@@ -20,49 +20,64 @@
     "display_name": "Deutsche Telekom",
     "note": null,
     "region": "Western Europe",
+    "feed": null,
     "collector_location": "Amsterdam (AMS-IX / NL-IX)",
-    "bview_url": "https://data.ris.ripe.net/rrc03/2026.12/bview.20261203.0800.gz",
-    "bview_time": "2026-12-03T13:30:00+05:30",
-    "bview_routes": 1299767
+    "bview_url": "https://data.ris.ripe.net/rrc03/2026.12/bview.20261203.1600.gz",
+    "bview_time": "2026-12-03T21:30:00+05:30",
+    "bview_routes": 1300383
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc03/2026.12/updates.20261203.1415.gz",
-    "last_file": "https://data.ris.ripe.net/rrc03/2026.12/updates.20261203.1510.gz",
-    "files": 12,
+    "first_file": "https://data.ris.ripe.net/rrc03/2026.12/updates.20261203.1600.gz",
+    "last_file": "https://data.ris.ripe.net/rrc03/2026.12/updates.20261203.1620.gz",
+    "files": 5,
     "missing_files": [],
     "stats": {
-      "withdrawals": 3836,
-      "announce_replace": 102013,
-      "announce_new_prefix": 4113,
-      "announce_duplicate": 4461,
-      "files": 12
+      "withdrawals": 1128,
+      "announce_new_prefix": 1267,
+      "announce_replace": 36789,
+      "announce_duplicate": 1109,
+      "files": 5
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-03T13:30:00+05:30",
+    "compared_at": "2026-12-03T21:30:00+05:30",
+    "routes_built": 1300383,
+    "routes_bview": 1300383,
+    "identical": 1300383,
+    "identical_pct": 100.0,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 4.4,
-    "apply_updates_run": 7.8,
-    "write": 14.9,
+    "download_updates_self_check": 2.7,
+    "apply_updates_self_check": 6.2,
+    "load_bview": 80.1,
+    "download_updates_run": 1.4,
+    "apply_updates_run": 3.6,
+    "write": 16.4,
     "save_state": 2.3,
-    "total": 59.2
+    "total": 165.2
   },
-  "generated_at": "2026-12-03T20:55:24+05:30",
+  "generated_at": "2026-12-03T22:01:39+05:30",
   "counts": {
-    "routes": 1300363,
+    "routes": 1300522,
     "routes_by_session": {
-      "2001:7f8:1::a500:3320:1 (IPv6)": 228173,
-      "80.249.209.211 (IPv4)": 1072190
+      "2001:7f8:1::a500:3320:1 (IPv6)": 228091,
+      "80.249.209.211 (IPv4)": 1072431
     },
-    "unique_raw_paths": 157124,
-    "unique_clean_paths": 146109,
-    "origin_asns": 86115,
-    "adjacencies": 131173,
-    "asns_with_observed_upstream": 86463,
+    "unique_raw_paths": 157191,
+    "unique_clean_paths": 146189,
+    "origin_asns": 86114,
+    "adjacencies": 131203,
+    "asns_with_observed_upstream": 86458,
     "routes_with_any_flag": 662
   },
   "flags": {
@@ -101,21 +116,21 @@
   },
   "path_length_by_routes": {
     "1": 981,
-    "2": 54995,
-    "3": 554646,
-    "4": 494708,
-    "5": 166855,
-    "6": 21660,
-    "7": 5001,
-    "8": 1302,
-    "9": 197,
+    "2": 54975,
+    "3": 554854,
+    "4": 494853,
+    "5": 166626,
+    "6": 21730,
+    "7": 4995,
+    "8": 1290,
+    "9": 200,
     "10": 14,
     "12": 3,
     "25": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 15221078,
-    "paths.tsv.gz": 3918006,
-    "adjacency.tsv.gz": 701282
+    "routes.tsv.gz": 15221866,
+    "paths.tsv.gz": 3919493,
+    "adjacency.tsv.gz": 701300
   }
 }
