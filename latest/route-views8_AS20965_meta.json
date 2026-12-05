@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-05T22:45:00+05:30",
+  "as_of": "2026-12-05T23:45:00+05:30",
   "run": {
     "mode": "continue",
-    "reason": "saved state as of 2026-12-05 22:00 IST",
+    "reason": "saved state as of 2026-12-05 22:45 IST",
     "collector_sources": [
       "route-views8_AS151704",
       "route-views8_AS174",
@@ -28,16 +28,16 @@
     "bview_routes": 24834
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261205.1630.bz2",
-    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261205.1700.bz2",
-    "files": 3,
+    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261205.1715.bz2",
+    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261205.1800.bz2",
+    "files": 4,
     "missing_files": [],
     "stats": {
-      "withdrawals": 577,
-      "announce_replace": 629,
-      "announce_new_prefix": 678,
-      "announce_duplicate": 271,
-      "files": 3
+      "announce_new_prefix": 696,
+      "announce_duplicate": 694,
+      "withdrawals": 821,
+      "announce_replace": 208,
+      "files": 4
     },
     "applied": true
   },
@@ -47,25 +47,25 @@
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 2.2,
-    "apply_updates_run": 6.2,
-    "write": 0.3,
+    "download_updates_run": 1.4,
+    "apply_updates_run": 5.3,
+    "write": 0.2,
     "save_state": 0.0,
-    "total": 51.2
+    "total": 40.7
   },
-  "generated_at": "2026-12-05T22:57:46+05:30",
+  "generated_at": "2026-12-05T23:56:20+05:30",
   "counts": {
-    "routes": 24848,
+    "routes": 24723,
     "routes_by_session": {
-      "2001:798:aa:1::8 (IPv6)": 6578,
-      "62.40.96.16 (IPv4)": 18270
+      "2001:798:aa:1::8 (IPv6)": 6451,
+      "62.40.96.16 (IPv4)": 18272
     },
-    "unique_raw_paths": 7147,
-    "unique_clean_paths": 6981,
-    "origin_asns": 6795,
-    "adjacencies": 7026,
-    "asns_with_observed_upstream": 6855,
-    "routes_with_any_flag": 46
+    "unique_raw_paths": 7023,
+    "unique_clean_paths": 6858,
+    "origin_asns": 6672,
+    "adjacencies": 6902,
+    "asns_with_observed_upstream": 6730,
+    "routes_with_any_flag": 52
   },
   "flags": {
     "as_set": {
@@ -77,8 +77,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 1,
-      "routes": 40
+      "paths": 3,
+      "routes": 46
     },
     "private": {
       "paths": 0,
@@ -104,16 +104,16 @@
   "path_length_by_routes": {
     "1": 3,
     "2": 3870,
-    "3": 6775,
-    "4": 10726,
-    "5": 2533,
-    "6": 774,
-    "7": 162,
+    "3": 6770,
+    "4": 10598,
+    "5": 2534,
+    "6": 779,
+    "7": 164,
     "8": 5
   },
   "files_bytes": {
-    "routes.tsv.gz": 334617,
-    "paths.tsv.gz": 156024,
-    "adjacency.tsv.gz": 29067
+    "routes.tsv.gz": 332008,
+    "paths.tsv.gz": 153273,
+    "adjacency.tsv.gz": 28638
   }
 }
