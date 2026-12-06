@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-06T12:45:00+05:30",
+  "as_of": "2026-12-06T14:00:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-06 11:45 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-06 13:30 IST",
     "collector_sources": [
       "route-views.napafrica_AS37468",
       "route-views.napafrica_AS30844"
@@ -22,48 +22,62 @@
     "region": "Middle Africa",
     "feed": null,
     "collector_location": "Johannesburg (NAPAfrica)",
-    "bview_url": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/RIBS/rib.20261206.0000.bz2",
-    "bview_time": "2026-12-06T05:30:00+05:30",
-    "bview_routes": 1341254
+    "bview_url": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/RIBS/rib.20261206.0800.bz2",
+    "bview_time": "2026-12-06T13:30:00+05:30",
+    "bview_routes": 1341092
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261206.0615.bz2",
-    "last_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261206.0700.bz2",
-    "files": 4,
+    "first_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261206.0800.bz2",
+    "last_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261206.0815.bz2",
+    "files": 2,
     "missing_files": [],
     "stats": {
-      "announce_replace": 186229,
-      "announce_duplicate": 2666,
-      "announce_new_prefix": 6595,
-      "withdrawals": 6580,
-      "files": 4
+      "announce_replace": 117774,
+      "announce_duplicate": 1639,
+      "announce_new_prefix": 3526,
+      "withdrawals": 3872,
+      "files": 2
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-06T05:30:00+05:30",
+    "compared_at": "2026-12-06T13:30:00+05:30",
+    "routes_built": 1341092,
+    "routes_bview": 1341092,
+    "identical": 1340136,
+    "identical_pct": 99.9287,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 956
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 2.4,
-    "apply_updates_run": 9.3,
-    "write": 17.0,
-    "save_state": 2.1,
-    "total": 45.8
+    "download_updates_self_check": 1.6,
+    "apply_updates_self_check": 6.8,
+    "load_bview": 80.8,
+    "download_updates_run": 6.6,
+    "apply_updates_run": 11.6,
+    "write": 12.2,
+    "save_state": 1.9,
+    "total": 173.2
   },
-  "generated_at": "2026-12-06T12:57:06+05:30",
+  "generated_at": "2026-12-06T14:07:38+05:30",
   "counts": {
-    "routes": 1341199,
+    "routes": 1340746,
     "routes_by_session": {
-      "196.60.8.60 (IPv4)": 1084601,
-      "2001:43f8:6d0::60 (IPv6)": 256598
+      "196.60.8.60 (IPv4)": 1084175,
+      "2001:43f8:6d0::60 (IPv6)": 256571
     },
-    "unique_raw_paths": 171958,
-    "unique_clean_paths": 157735,
-    "origin_asns": 86784,
-    "adjacencies": 135240,
-    "asns_with_observed_upstream": 87090,
+    "unique_raw_paths": 171842,
+    "unique_clean_paths": 157616,
+    "origin_asns": 86727,
+    "adjacencies": 135173,
+    "asns_with_observed_upstream": 87033,
     "routes_with_any_flag": 746
   },
   "flags": {
@@ -102,22 +116,22 @@
   },
   "path_length_by_routes": {
     "1": 15,
-    "2": 122189,
-    "3": 491705,
-    "4": 472708,
-    "5": 196754,
-    "6": 46713,
-    "7": 8105,
-    "8": 2414,
-    "9": 561,
-    "10": 29,
+    "2": 126199,
+    "3": 491372,
+    "4": 468093,
+    "5": 197352,
+    "6": 46656,
+    "7": 8058,
+    "8": 2394,
+    "9": 571,
+    "10": 30,
     "11": 4,
     "26": 1,
     "28": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 18596893,
-    "paths.tsv.gz": 4366156,
-    "adjacency.tsv.gz": 730749
+    "routes.tsv.gz": 18587443,
+    "paths.tsv.gz": 4364143,
+    "adjacency.tsv.gz": 730466
   }
 }
