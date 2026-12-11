@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-11T12:45:00+05:30",
+  "as_of": "2026-12-11T14:00:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-11 11:45 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-11 13:30 IST",
     "collector_sources": [
       "route-views8_AS151704",
       "route-views8_AS174",
@@ -22,48 +22,62 @@
     "region": "Northern America",
     "feed": null,
     "collector_location": "Eugene, Oregon (multihop)",
-    "bview_url": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/RIBS/rib.20261211.0000.bz2",
-    "bview_time": "2026-12-11T05:30:00+05:30",
-    "bview_routes": 1070967
+    "bview_url": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/RIBS/rib.20261211.0800.bz2",
+    "bview_time": "2026-12-11T13:30:00+05:30",
+    "bview_routes": 1070729
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261211.0615.bz2",
-    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261211.0700.bz2",
-    "files": 4,
+    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261211.0800.bz2",
+    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261211.0815.bz2",
+    "files": 2,
     "missing_files": [],
     "stats": {
-      "withdrawals": 1285,
-      "announce_replace": 19693,
-      "announce_duplicate": 35161,
-      "announce_new_prefix": 1316,
-      "files": 4
+      "withdrawals": 771,
+      "announce_duplicate": 24888,
+      "announce_replace": 16689,
+      "announce_new_prefix": 942,
+      "files": 2
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-11T05:30:00+05:30",
+    "compared_at": "2026-12-11T13:30:00+05:30",
+    "routes_built": 1070729,
+    "routes_bview": 1070729,
+    "identical": 1070729,
+    "identical_pct": 100.0,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 3.0,
-    "apply_updates_run": 9.8,
-    "write": 11.6,
-    "save_state": 1.6,
-    "total": 60.3
+    "download_updates_self_check": 3.0,
+    "apply_updates_self_check": 5.9,
+    "load_bview": 63.2,
+    "download_updates_run": 1.6,
+    "apply_updates_run": 2.9,
+    "write": 8.9,
+    "save_state": 1.4,
+    "total": 138.5
   },
-  "generated_at": "2026-12-11T12:58:56+05:30",
+  "generated_at": "2026-12-11T14:08:02+05:30",
   "counts": {
-    "routes": 1070733,
+    "routes": 1070900,
     "routes_by_session": {
-      "149.6.36.21 (IPv4)": 1070733
+      "149.6.36.21 (IPv4)": 1070900
     },
-    "unique_raw_paths": 128893,
-    "unique_clean_paths": 118107,
-    "origin_asns": 79091,
-    "adjacencies": 115372,
-    "asns_with_observed_upstream": 79650,
-    "routes_with_any_flag": 649
+    "unique_raw_paths": 128873,
+    "unique_clean_paths": 118083,
+    "origin_asns": 79087,
+    "adjacencies": 115358,
+    "asns_with_observed_upstream": 79646,
+    "routes_with_any_flag": 645
   },
   "flags": {
     "as_set": {
@@ -75,8 +89,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 127,
-      "routes": 440
+      "paths": 123,
+      "routes": 436
     },
     "private": {
       "paths": 2,
@@ -101,19 +115,19 @@
   },
   "path_length_by_routes": {
     "1": 2197,
-    "2": 206372,
-    "3": 485409,
-    "4": 283700,
-    "5": 76355,
-    "6": 11805,
-    "7": 3548,
-    "8": 1160,
+    "2": 206813,
+    "3": 485773,
+    "4": 283331,
+    "5": 76184,
+    "6": 11841,
+    "7": 3434,
+    "8": 1140,
     "9": 179,
     "10": 8
   },
   "files_bytes": {
-    "routes.tsv.gz": 11181082,
-    "paths.tsv.gz": 3234729,
-    "adjacency.tsv.gz": 596774
+    "routes.tsv.gz": 11184367,
+    "paths.tsv.gz": 3234045,
+    "adjacency.tsv.gz": 596725
   }
 }
