@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-11T14:00:00+05:30",
+  "as_of": "2026-12-11T14:45:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2026-12-11 13:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2026-12-11 14:00 IST",
     "collector_sources": [
       "route-views.eqix_AS6939"
     ]
@@ -26,42 +26,28 @@
     "bview_routes": 0
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views.eqix/bgpdata/2026.12/UPDATES/updates.20261211.0800.bz2",
-    "last_file": "https://archive.routeviews.org/route-views.eqix/bgpdata/2026.12/UPDATES/updates.20261211.0815.bz2",
-    "files": 2,
+    "first_file": "https://archive.routeviews.org/route-views.eqix/bgpdata/2026.12/UPDATES/updates.20261211.0830.bz2",
+    "last_file": "https://archive.routeviews.org/route-views.eqix/bgpdata/2026.12/UPDATES/updates.20261211.0900.bz2",
+    "files": 3,
     "missing_files": [],
     "stats": {
-      "files": 2
+      "files": 3
     },
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-11T05:30:00+05:30",
-    "compared_at": "2026-12-11T13:30:00+05:30",
-    "routes_built": 1358018,
-    "routes_bview": 0,
-    "identical": 0,
-    "identical_pct": 0.0,
-    "only_in_built": 1358018,
-    "only_in_bview": 0,
-    "path_differs": 0,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 1.8,
-    "apply_updates_self_check": 3.2,
-    "load_bview": 39.5,
-    "download_updates_run": 1.6,
-    "apply_updates_run": 2.2,
+    "download_updates_run": 1.5,
+    "apply_updates_run": 4.6,
     "write": 0.0,
     "save_state": 0.0,
-    "total": 76.5
+    "total": 6.4
   },
-  "generated_at": "2026-12-11T14:03:15+05:30",
+  "generated_at": "2026-12-11T14:55:27+05:30",
   "counts": {
     "routes": 0,
     "routes_by_session": {},
