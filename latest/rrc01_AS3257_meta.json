@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-12T14:10:00+05:30",
+  "as_of": "2026-12-12T14:55:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2026-12-12 13:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2026-12-12 14:10 IST",
     "collector_sources": [
       "rrc01_AS3257"
     ]
@@ -26,58 +26,44 @@
     "bview_routes": 1326963
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261212.0800.gz",
-    "last_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261212.0835.gz",
-    "files": 8,
+    "first_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261212.0840.gz",
+    "last_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261212.0920.gz",
+    "files": 9,
     "missing_files": [],
     "stats": {
-      "withdrawals": 3885,
-      "announce_replace": 54148,
-      "announce_new_prefix": 3705,
-      "announce_duplicate": 135,
-      "files": 8
+      "announce_replace": 49923,
+      "announce_new_prefix": 3409,
+      "withdrawals": 3300,
+      "announce_duplicate": 218,
+      "files": 9
     },
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-12T05:30:00+05:30",
-    "compared_at": "2026-12-12T13:30:00+05:30",
-    "routes_built": 1326963,
-    "routes_bview": 1326963,
-    "identical": 1326963,
-    "identical_pct": 100.0,
-    "only_in_built": 0,
-    "only_in_bview": 0,
-    "path_differs": 0,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 2.2,
-    "apply_updates_self_check": 1.2,
-    "load_bview": 60.4,
-    "download_updates_run": 2.0,
-    "apply_updates_run": 3.3,
-    "write": 13.5,
-    "save_state": 2.0,
-    "total": 115.3
+    "download_updates_run": 2.9,
+    "apply_updates_run": 2.5,
+    "write": 10.6,
+    "save_state": 1.6,
+    "total": 25.0
   },
-  "generated_at": "2026-12-12T14:13:00+05:30",
+  "generated_at": "2026-12-12T14:57:05+05:30",
   "counts": {
-    "routes": 1326783,
+    "routes": 1326892,
     "routes_by_session": {
-      "195.66.224.32 (IPv4)": 1074707,
-      "2001:7f8:4::cb9:1 (IPv6)": 252076
+      "195.66.224.32 (IPv4)": 1074604,
+      "2001:7f8:4::cb9:1 (IPv6)": 252288
     },
-    "unique_raw_paths": 170885,
-    "unique_clean_paths": 157024,
-    "origin_asns": 86722,
-    "adjacencies": 130506,
-    "asns_with_observed_upstream": 87012,
-    "routes_with_any_flag": 471125
+    "unique_raw_paths": 170948,
+    "unique_clean_paths": 157093,
+    "origin_asns": 86797,
+    "adjacencies": 130583,
+    "asns_with_observed_upstream": 87086,
+    "routes_with_any_flag": 471010
   },
   "flags": {
     "as_set": {
@@ -89,8 +75,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 156,
-      "routes": 549
+      "paths": 155,
+      "routes": 547
     },
     "private": {
       "paths": 4,
@@ -105,8 +91,8 @@
       "routes": 0
     },
     "peer_mismatch": {
-      "paths": 65206,
-      "routes": 470594
+      "paths": 65199,
+      "routes": 470481
     },
     "empty": {
       "paths": 0,
@@ -115,22 +101,22 @@
   },
   "path_length_by_routes": {
     "1": 100,
-    "2": 45874,
-    "3": 498445,
-    "4": 501021,
-    "5": 218947,
-    "6": 47215,
-    "7": 10478,
-    "8": 3448,
-    "9": 1113,
-    "10": 125,
-    "11": 15,
+    "2": 46023,
+    "3": 498568,
+    "4": 500953,
+    "5": 218776,
+    "6": 47249,
+    "7": 10519,
+    "8": 3503,
+    "9": 1086,
+    "10": 112,
+    "11": 1,
     "25": 1,
     "62": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 14357821,
-    "paths.tsv.gz": 4364220,
-    "adjacency.tsv.gz": 708904
+    "routes.tsv.gz": 14360860,
+    "paths.tsv.gz": 4365372,
+    "adjacency.tsv.gz": 709120
   }
 }
