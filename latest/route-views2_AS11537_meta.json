@@ -2,8 +2,8 @@
   "schema_version": 1,
   "as_of": "2026-12-15T22:45:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2026-12-15 21:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2026-12-15 22:45 IST",
     "collector_sources": [
       "route-views2_AS11537"
     ]
@@ -25,46 +25,26 @@
     "bview_routes": 23797
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/bgpdata/2026.12/UPDATES/updates.20261215.1600.bz2",
-    "last_file": "https://archive.routeviews.org/bgpdata/2026.12/UPDATES/updates.20261215.1700.bz2",
-    "files": 5,
+    "first_file": null,
+    "last_file": null,
+    "files": 0,
     "missing_files": [],
-    "stats": {
-      "announce_new_prefix": 402,
-      "announce_replace": 536,
-      "announce_duplicate": 220,
-      "withdrawals": 392,
-      "files": 5
-    },
+    "stats": {},
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-15T13:30:00+05:30",
-    "compared_at": "2026-12-15T21:30:00+05:30",
-    "routes_built": 23797,
-    "routes_bview": 23797,
-    "identical": 23797,
-    "identical_pct": 100.0,
-    "only_in_built": 0,
-    "only_in_bview": 0,
-    "path_differs": 0,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 1.4,
-    "apply_updates_self_check": 1.2,
-    "load_bview": 40.1,
-    "download_updates_run": 1.5,
-    "apply_updates_run": 2.0,
-    "write": 0.2,
+    "download_updates_run": 0.0,
+    "apply_updates_run": 0.0,
+    "write": 0.1,
     "save_state": 0.0,
-    "total": 75.4
+    "total": 1.0
   },
-  "generated_at": "2026-12-15T22:48:36+05:30",
+  "generated_at": "2026-12-15T22:56:40+05:30",
   "counts": {
     "routes": 23807,
     "routes_by_session": {
