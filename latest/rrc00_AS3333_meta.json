@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-16T10:50:00+05:30",
+  "as_of": "2026-12-16T11:50:00+05:30",
   "run": {
     "mode": "continue",
-    "reason": "saved state as of 2026-12-16 09:50 IST",
+    "reason": "saved state as of 2026-12-16 10:50 IST",
     "collector_sources": [
       "rrc00_AS7018",
       "rrc00_AS3549",
@@ -29,16 +29,17 @@
     "bview_routes": 1350580
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261216.0420.gz",
-    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261216.0515.gz",
+    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261216.0520.gz",
+    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261216.0615.gz",
     "files": 12,
     "missing_files": [],
     "stats": {
-      "announce_replace": 94238,
-      "announce_duplicate": 3354,
-      "announce_new_prefix": 2661,
-      "withdrawals": 2281,
-      "files": 12
+      "announce_replace": 317426,
+      "announce_new_prefix": 2590,
+      "announce_duplicate": 13214,
+      "withdrawals": 2796,
+      "files": 12,
+      "withdraw_unknown_prefix": 3
     },
     "applied": true
   },
@@ -48,25 +49,25 @@
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 3.3,
-    "apply_updates_run": 11.7,
-    "write": 16.3,
-    "save_state": 2.2,
-    "total": 103.6
+    "download_updates_run": 6.4,
+    "apply_updates_run": 16.0,
+    "write": 14.9,
+    "save_state": 3.1,
+    "total": 104.0
   },
-  "generated_at": "2026-12-16T10:52:46+05:30",
+  "generated_at": "2026-12-16T11:52:48+05:30",
   "counts": {
-    "routes": 1350747,
+    "routes": 1350541,
     "routes_by_session": {
-      "193.0.0.56 (IPv4)": 1084101,
-      "193.0.0.56 (IPv6)": 266646
+      "193.0.0.56 (IPv4)": 1084084,
+      "193.0.0.56 (IPv6)": 266457
     },
-    "unique_raw_paths": 171363,
-    "unique_clean_paths": 160905,
-    "origin_asns": 86915,
-    "adjacencies": 137118,
-    "asns_with_observed_upstream": 87211,
-    "routes_with_any_flag": 766
+    "unique_raw_paths": 171392,
+    "unique_clean_paths": 160932,
+    "origin_asns": 86912,
+    "adjacencies": 137141,
+    "asns_with_observed_upstream": 87208,
+    "routes_with_any_flag": 769
   },
   "flags": {
     "as_set": {
@@ -79,15 +80,15 @@
     },
     "loop": {
       "paths": 143,
-      "routes": 546
+      "routes": 547
     },
     "private": {
       "paths": 13,
-      "routes": 18
+      "routes": 19
     },
     "reserved": {
-      "paths": 12,
-      "routes": 13
+      "paths": 13,
+      "routes": 14
     },
     "as_trans": {
       "paths": 0,
@@ -104,23 +105,22 @@
   },
   "path_length_by_routes": {
     "1": 8,
-    "2": 53219,
-    "3": 313762,
-    "4": 633857,
-    "5": 281335,
-    "6": 57036,
-    "7": 8082,
-    "8": 2757,
+    "2": 53139,
+    "3": 313636,
+    "4": 633468,
+    "5": 281548,
+    "6": 57190,
+    "7": 8101,
+    "8": 2762,
     "9": 605,
     "10": 67,
     "11": 15,
-    "12": 2,
     "25": 1,
     "61": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 16251217,
-    "paths.tsv.gz": 4304963,
-    "adjacency.tsv.gz": 732685
+    "routes.tsv.gz": 16177376,
+    "paths.tsv.gz": 4305902,
+    "adjacency.tsv.gz": 732848
   }
 }
