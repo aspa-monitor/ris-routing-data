@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17T14:10:00+05:30",
+  "as_of": "2026-12-17T14:55:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2026-12-17 13:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2026-12-17 14:10 IST",
     "collector_sources": [
       "rrc01_AS3257"
     ]
@@ -26,58 +26,44 @@
     "bview_routes": 1328623
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261217.0800.gz",
-    "last_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261217.0835.gz",
-    "files": 8,
+    "first_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261217.0840.gz",
+    "last_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261217.0920.gz",
+    "files": 9,
     "missing_files": [],
     "stats": {
-      "announce_replace": 61781,
-      "withdrawals": 3772,
-      "announce_new_prefix": 3555,
-      "announce_duplicate": 1309,
-      "files": 8
+      "announce_replace": 90483,
+      "announce_new_prefix": 5318,
+      "withdrawals": 5505,
+      "announce_duplicate": 535,
+      "files": 9
     },
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-17T05:30:00+05:30",
-    "compared_at": "2026-12-17T13:30:00+05:30",
-    "routes_built": 1328623,
-    "routes_bview": 1328623,
-    "identical": 1328623,
-    "identical_pct": 100.0,
-    "only_in_built": 0,
-    "only_in_bview": 0,
-    "path_differs": 0,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 2.3,
-    "apply_updates_self_check": 1.9,
-    "load_bview": 64.2,
-    "download_updates_run": 2.3,
-    "apply_updates_run": 3.5,
-    "write": 14.2,
-    "save_state": 2.2,
-    "total": 126.2
+    "download_updates_run": 3.9,
+    "apply_updates_run": 3.1,
+    "write": 10.9,
+    "save_state": 1.8,
+    "total": 27.8
   },
-  "generated_at": "2026-12-17T14:14:31+05:30",
+  "generated_at": "2026-12-17T14:57:24+05:30",
   "counts": {
-    "routes": 1328406,
+    "routes": 1328219,
     "routes_by_session": {
-      "195.66.224.32 (IPv4)": 1075770,
-      "2001:7f8:4::cb9:1 (IPv6)": 252636
+      "195.66.224.32 (IPv4)": 1075671,
+      "2001:7f8:4::cb9:1 (IPv6)": 252548
     },
-    "unique_raw_paths": 170721,
-    "unique_clean_paths": 156854,
-    "origin_asns": 86646,
-    "adjacencies": 130457,
-    "asns_with_observed_upstream": 86949,
-    "routes_with_any_flag": 471336
+    "unique_raw_paths": 170864,
+    "unique_clean_paths": 157005,
+    "origin_asns": 86809,
+    "adjacencies": 130619,
+    "asns_with_observed_upstream": 87111,
+    "routes_with_any_flag": 470813
   },
   "flags": {
     "as_set": {
@@ -89,8 +75,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 157,
-      "routes": 545
+      "paths": 159,
+      "routes": 547
     },
     "private": {
       "paths": 4,
@@ -105,8 +91,8 @@
       "routes": 0
     },
     "peer_mismatch": {
-      "paths": 65227,
-      "routes": 470817
+      "paths": 65107,
+      "routes": 470292
     },
     "empty": {
       "paths": 0,
@@ -115,23 +101,23 @@
   },
   "path_length_by_routes": {
     "1": 100,
-    "2": 45762,
-    "3": 499006,
-    "4": 502717,
-    "5": 221156,
-    "6": 46231,
-    "7": 8830,
-    "8": 3195,
-    "9": 1209,
-    "10": 189,
-    "11": 8,
+    "2": 45642,
+    "3": 498918,
+    "4": 502636,
+    "5": 221073,
+    "6": 46384,
+    "7": 8851,
+    "8": 3207,
+    "9": 1206,
+    "10": 190,
+    "11": 9,
     "12": 1,
     "25": 1,
     "62": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 14665127,
-    "paths.tsv.gz": 4361044,
-    "adjacency.tsv.gz": 708749
+    "routes.tsv.gz": 14665779,
+    "paths.tsv.gz": 4363912,
+    "adjacency.tsv.gz": 709185
   }
 }
