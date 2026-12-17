@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17T20:45:00+05:30",
+  "as_of": "2026-12-17T22:00:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-17 20:45 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-17 21:30 IST",
     "collector_sources": [
       "route-views8_AS151704",
       "route-views8_AS174",
@@ -23,43 +23,63 @@
     "region": "Southern Asia",
     "feed": null,
     "collector_location": "Eugene, Oregon (multihop)",
-    "bview_url": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/RIBS/rib.20261217.0800.bz2",
-    "bview_time": "2026-12-17T13:30:00+05:30",
-    "bview_routes": 1369895
+    "bview_url": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/RIBS/rib.20261217.1600.bz2",
+    "bview_time": "2026-12-17T21:30:00+05:30",
+    "bview_routes": 1369763
   },
   "updates": {
-    "first_file": null,
-    "last_file": null,
-    "files": 0,
+    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261217.1600.bz2",
+    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261217.1615.bz2",
+    "files": 2,
     "missing_files": [],
-    "stats": {},
+    "stats": {
+      "announce_replace": 76338,
+      "announce_new_prefix": 2184,
+      "withdrawals": 1940,
+      "announce_duplicate": 201,
+      "files": 2
+    },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-17T13:30:00+05:30",
+    "compared_at": "2026-12-17T21:30:00+05:30",
+    "routes_built": 1369763,
+    "routes_bview": 1369763,
+    "identical": 1250021,
+    "identical_pct": 91.2582,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 119742
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 0.0,
-    "apply_updates_run": 0.0,
-    "write": 12.8,
-    "save_state": 1.8,
-    "total": 25.7
+    "download_updates_self_check": 4.7,
+    "apply_updates_self_check": 9.5,
+    "load_bview": 100.2,
+    "download_updates_run": 2.9,
+    "apply_updates_run": 4.6,
+    "write": 18.6,
+    "save_state": 2.3,
+    "total": 200.5
   },
-  "generated_at": "2026-12-17T20:56:01+05:30",
+  "generated_at": "2026-12-17T22:13:59+05:30",
   "counts": {
-    "routes": 1369544,
+    "routes": 1370007,
     "routes_by_session": {
-      "2a0b:4e07:1c00:2::1 (IPv6)": 268738,
-      "85.209.161.5 (IPv4)": 1100806
+      "2a0b:4e07:1c00:2::1 (IPv6)": 268881,
+      "85.209.161.5 (IPv4)": 1101126
     },
-    "unique_raw_paths": 187163,
-    "unique_clean_paths": 168305,
+    "unique_raw_paths": 187210,
+    "unique_clean_paths": 168306,
     "origin_asns": 87002,
-    "adjacencies": 140043,
-    "asns_with_observed_upstream": 87277,
-    "routes_with_any_flag": 864
+    "adjacencies": 140073,
+    "asns_with_observed_upstream": 87276,
+    "routes_with_any_flag": 863
   },
   "flags": {
     "as_set": {
@@ -75,8 +95,8 @@
       "routes": 542
     },
     "private": {
-      "paths": 52,
-      "routes": 95
+      "paths": 51,
+      "routes": 94
     },
     "reserved": {
       "paths": 14,
@@ -97,22 +117,21 @@
   },
   "path_length_by_routes": {
     "1": 28,
-    "2": 23568,
-    "3": 171961,
-    "4": 493250,
-    "5": 471965,
-    "6": 161171,
-    "7": 38141,
-    "8": 5767,
-    "9": 2989,
+    "2": 23396,
+    "3": 172451,
+    "4": 492081,
+    "5": 470835,
+    "6": 161874,
+    "7": 39476,
+    "8": 6148,
+    "9": 3015,
     "10": 658,
     "11": 44,
-    "13": 1,
     "26": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 15712127,
-    "paths.tsv.gz": 4854589,
-    "adjacency.tsv.gz": 744750
+    "routes.tsv.gz": 15560633,
+    "paths.tsv.gz": 4855672,
+    "adjacency.tsv.gz": 744897
   }
 }
