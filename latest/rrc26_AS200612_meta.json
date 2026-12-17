@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17T22:10:00+05:30",
+  "as_of": "2026-12-17T22:55:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2026-12-17 21:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2026-12-17 22:10 IST",
     "collector_sources": [
       "rrc26_AS200612"
     ]
@@ -26,79 +26,65 @@
     "bview_routes": 1356822
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc26/2026.12/updates.20261217.1600.gz",
-    "last_file": "https://data.ris.ripe.net/rrc26/2026.12/updates.20261217.1635.gz",
-    "files": 8,
+    "first_file": "https://data.ris.ripe.net/rrc26/2026.12/updates.20261217.1640.gz",
+    "last_file": "https://data.ris.ripe.net/rrc26/2026.12/updates.20261217.1720.gz",
+    "files": 9,
     "missing_files": [],
     "stats": {
-      "announce_replace": 37354,
-      "announce_new_prefix": 2379,
-      "withdrawals": 2184,
-      "announce_duplicate": 382,
-      "files": 8
+      "announce_replace": 53785,
+      "announce_new_prefix": 2681,
+      "withdrawals": 2644,
+      "announce_duplicate": 321,
+      "files": 9
     },
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-17T13:30:00+05:30",
-    "compared_at": "2026-12-17T21:30:00+05:30",
-    "routes_built": 1356822,
-    "routes_bview": 1356822,
-    "identical": 1356822,
-    "identical_pct": 100.0,
-    "only_in_built": 0,
-    "only_in_bview": 0,
-    "path_differs": 0,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 0.9,
-    "apply_updates_self_check": 0.6,
-    "load_bview": 22.2,
-    "download_updates_run": 1.0,
+    "download_updates_run": 2.9,
     "apply_updates_run": 0.8,
-    "write": 17.4,
-    "save_state": 2.3,
-    "total": 62.2
+    "write": 16.8,
+    "save_state": 2.2,
+    "total": 32.9
   },
-  "generated_at": "2026-12-17T22:15:17+05:30",
+  "generated_at": "2026-12-17T22:59:00+05:30",
   "counts": {
-    "routes": 1357017,
+    "routes": 1357054,
     "routes_by_session": {
-      "185.1.8.50 (IPv4)": 1091306,
-      "2001:7f8:73:0:3:fa4:0:1 (IPv6)": 265711
+      "185.1.8.50 (IPv4)": 1091389,
+      "2001:7f8:73:0:3:fa4:0:1 (IPv6)": 265665
     },
-    "unique_raw_paths": 180552,
-    "unique_clean_paths": 169195,
-    "origin_asns": 86680,
-    "adjacencies": 139145,
-    "asns_with_observed_upstream": 86966,
-    "routes_with_any_flag": 789
+    "unique_raw_paths": 180477,
+    "unique_clean_paths": 169122,
+    "origin_asns": 86638,
+    "adjacencies": 139110,
+    "asns_with_observed_upstream": 86926,
+    "routes_with_any_flag": 785
   },
   "flags": {
     "as_set": {
-      "paths": 124,
-      "routes": 226
+      "paths": 122,
+      "routes": 224
     },
     "confed": {
       "paths": 0,
       "routes": 0
     },
     "loop": {
-      "paths": 143,
-      "routes": 525
+      "paths": 142,
+      "routes": 524
     },
     "private": {
       "paths": 6,
       "routes": 7
     },
     "reserved": {
-      "paths": 20,
-      "routes": 39
+      "paths": 19,
+      "routes": 38
     },
     "as_trans": {
       "paths": 0,
@@ -115,21 +101,21 @@
   },
   "path_length_by_routes": {
     "1": 22,
-    "2": 34440,
-    "3": 370128,
-    "4": 591655,
-    "5": 288785,
-    "6": 60377,
+    "2": 34464,
+    "3": 370650,
+    "4": 590927,
+    "5": 288657,
+    "6": 60642,
     "7": 8581,
-    "8": 2337,
-    "9": 637,
-    "10": 43,
-    "11": 11,
+    "8": 2409,
+    "9": 641,
+    "10": 42,
+    "11": 18,
     "25": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 14842503,
-    "paths.tsv.gz": 4572221,
-    "adjacency.tsv.gz": 740058
+    "routes.tsv.gz": 14843162,
+    "paths.tsv.gz": 4571209,
+    "adjacency.tsv.gz": 740030
   }
 }
