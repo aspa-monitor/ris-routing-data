@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-18T06:10:00+05:30",
+  "as_of": "2026-12-18T06:55:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2026-12-18 05:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2026-12-18 06:10 IST",
     "collector_sources": [
       "rrc01_AS3257"
     ]
@@ -26,59 +26,45 @@
     "bview_routes": 1328983
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261218.0000.gz",
-    "last_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261218.0035.gz",
-    "files": 8,
+    "first_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261218.0040.gz",
+    "last_file": "https://data.ris.ripe.net/rrc01/2026.12/updates.20261218.0120.gz",
+    "files": 9,
     "missing_files": [],
     "stats": {
-      "announce_replace": 49739,
-      "withdrawals": 2798,
-      "announce_new_prefix": 2832,
-      "announce_duplicate": 218,
-      "withdraw_unknown_prefix": 3,
-      "files": 8
+      "announce_duplicate": 399,
+      "announce_replace": 56138,
+      "announce_new_prefix": 3253,
+      "withdrawals": 3171,
+      "files": 9,
+      "withdraw_unknown_prefix": 1
     },
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-17T21:30:00+05:30",
-    "compared_at": "2026-12-18T05:30:00+05:30",
-    "routes_built": 1328983,
-    "routes_bview": 1328983,
-    "identical": 1328983,
-    "identical_pct": 100.0,
-    "only_in_built": 0,
-    "only_in_bview": 0,
-    "path_differs": 0,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 2.6,
-    "apply_updates_self_check": 1.1,
-    "load_bview": 55.4,
-    "download_updates_run": 2.6,
-    "apply_updates_run": 3.2,
-    "write": 11.9,
-    "save_state": 1.8,
-    "total": 121.5
+    "download_updates_run": 2.3,
+    "apply_updates_run": 3.9,
+    "write": 14.3,
+    "save_state": 2.2,
+    "total": 31.5
   },
-  "generated_at": "2026-12-18T06:13:23+05:30",
+  "generated_at": "2026-12-18T06:58:38+05:30",
   "counts": {
-    "routes": 1329017,
+    "routes": 1329099,
     "routes_by_session": {
-      "195.66.224.32 (IPv4)": 1076018,
-      "2001:7f8:4::cb9:1 (IPv6)": 252999
+      "195.66.224.32 (IPv4)": 1076013,
+      "2001:7f8:4::cb9:1 (IPv6)": 253086
     },
-    "unique_raw_paths": 170874,
-    "unique_clean_paths": 157034,
-    "origin_asns": 86778,
-    "adjacencies": 130647,
-    "asns_with_observed_upstream": 87080,
-    "routes_with_any_flag": 471882
+    "unique_raw_paths": 170895,
+    "unique_clean_paths": 157056,
+    "origin_asns": 86796,
+    "adjacencies": 130665,
+    "asns_with_observed_upstream": 87097,
+    "routes_with_any_flag": 471916
   },
   "flags": {
     "as_set": {
@@ -90,8 +76,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 160,
-      "routes": 547
+      "paths": 159,
+      "routes": 546
     },
     "private": {
       "paths": 4,
@@ -106,8 +92,8 @@
       "routes": 0
     },
     "peer_mismatch": {
-      "paths": 65215,
-      "routes": 471361
+      "paths": 65230,
+      "routes": 471396
     },
     "empty": {
       "paths": 0,
@@ -116,22 +102,22 @@
   },
   "path_length_by_routes": {
     "1": 100,
-    "2": 45836,
-    "3": 498873,
-    "4": 502434,
-    "5": 221864,
-    "6": 46490,
-    "7": 8817,
+    "2": 45866,
+    "3": 498941,
+    "4": 502437,
+    "5": 221876,
+    "6": 46484,
+    "7": 8793,
     "8": 3202,
-    "9": 1202,
+    "9": 1201,
     "10": 189,
     "11": 8,
     "25": 1,
     "62": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 14707523,
-    "paths.tsv.gz": 4364730,
-    "adjacency.tsv.gz": 709569
+    "routes.tsv.gz": 14709329,
+    "paths.tsv.gz": 4365065,
+    "adjacency.tsv.gz": 709670
   }
 }
