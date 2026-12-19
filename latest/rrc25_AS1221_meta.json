@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-19T22:00:00+05:30",
+  "as_of": "2026-12-19T22:55:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2026-12-19 21:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2026-12-19 22:00 IST",
     "collector_sources": [
       "rrc25_AS1221"
     ]
@@ -26,57 +26,43 @@
     "bview_routes": 1339671
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc25/2026.12/updates.20261219.1600.gz",
-    "last_file": "https://data.ris.ripe.net/rrc25/2026.12/updates.20261219.1625.gz",
-    "files": 6,
+    "first_file": "https://data.ris.ripe.net/rrc25/2026.12/updates.20261219.1630.gz",
+    "last_file": "https://data.ris.ripe.net/rrc25/2026.12/updates.20261219.1720.gz",
+    "files": 11,
     "missing_files": [],
     "stats": {
-      "withdrawals": 963,
-      "announce_duplicate": 8615,
-      "announce_replace": 12851,
-      "announce_new_prefix": 1088,
-      "files": 6
+      "withdrawals": 1647,
+      "announce_duplicate": 15220,
+      "announce_new_prefix": 1647,
+      "announce_replace": 21520,
+      "files": 11
     },
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-19T13:30:00+05:30",
-    "compared_at": "2026-12-19T21:30:00+05:30",
-    "routes_built": 1339671,
-    "routes_bview": 1339671,
-    "identical": 1339671,
-    "identical_pct": 100.0,
-    "only_in_built": 0,
-    "only_in_bview": 0,
-    "path_differs": 0,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 2.3,
-    "apply_updates_self_check": 6.8,
-    "load_bview": 95.3,
-    "download_updates_run": 1.8,
-    "apply_updates_run": 4.4,
-    "write": 16.2,
-    "save_state": 2.2,
-    "total": 174.7
+    "download_updates_run": 4.4,
+    "apply_updates_run": 7.3,
+    "write": 15.9,
+    "save_state": 2.3,
+    "total": 37.7
   },
-  "generated_at": "2026-12-19T22:05:07+05:30",
+  "generated_at": "2026-12-19T22:56:23+05:30",
   "counts": {
     "routes": 1339796,
     "routes_by_session": {
-      "2001:8000:100::30:136 (IPv6)": 262694,
-      "203.62.252.13 (IPv4)": 1077102
+      "2001:8000:100::30:136 (IPv6)": 262661,
+      "203.62.252.13 (IPv4)": 1077135
     },
-    "unique_raw_paths": 165928,
-    "unique_clean_paths": 152406,
-    "origin_asns": 86936,
-    "adjacencies": 135723,
-    "asns_with_observed_upstream": 87253,
+    "unique_raw_paths": 165872,
+    "unique_clean_paths": 152360,
+    "origin_asns": 86875,
+    "adjacencies": 135670,
+    "asns_with_observed_upstream": 87192,
     "routes_with_any_flag": 742
   },
   "flags": {
@@ -116,21 +102,21 @@
   "path_length_by_routes": {
     "1": 272,
     "2": 20111,
-    "3": 106097,
-    "4": 532588,
-    "5": 505821,
-    "6": 149598,
-    "7": 19238,
-    "8": 4408,
-    "9": 1411,
+    "3": 106090,
+    "4": 532744,
+    "5": 505691,
+    "6": 149591,
+    "7": 19226,
+    "8": 4406,
+    "9": 1413,
     "10": 214,
     "11": 30,
     "12": 7,
     "26": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 12506150,
-    "paths.tsv.gz": 4290946,
-    "adjacency.tsv.gz": 724778
+    "routes.tsv.gz": 12509106,
+    "paths.tsv.gz": 4289891,
+    "adjacency.tsv.gz": 724557
   }
 }
