@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-19T20:50:00+05:30",
+  "as_of": "2026-12-19T21:50:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-19 19:55 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-19 21:30 IST",
     "collector_sources": [
       "rrc00_AS7018",
       "rrc00_AS3549",
@@ -24,48 +24,62 @@
     "region": "Australia and New Zealand",
     "feed": null,
     "collector_location": "Amsterdam (multihop)",
-    "bview_url": "https://data.ris.ripe.net/rrc00/2026.12/bview.20261219.0800.gz",
-    "bview_time": "2026-12-19T13:30:00+05:30",
-    "bview_routes": 1085747
+    "bview_url": "https://data.ris.ripe.net/rrc00/2026.12/bview.20261219.1600.gz",
+    "bview_time": "2026-12-19T21:30:00+05:30",
+    "bview_routes": 1085805
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261219.1425.gz",
-    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261219.1515.gz",
-    "files": 11,
+    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261219.1600.gz",
+    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261219.1615.gz",
+    "files": 4,
     "missing_files": [],
     "stats": {
-      "announce_duplicate": 3300,
-      "announce_replace": 9302,
-      "withdrawals": 1002,
-      "announce_new_prefix": 925,
-      "files": 11
+      "announce_replace": 3912,
+      "announce_duplicate": 1535,
+      "announce_new_prefix": 365,
+      "withdrawals": 393,
+      "files": 4
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-19T13:30:00+05:30",
+    "compared_at": "2026-12-19T21:30:00+05:30",
+    "routes_built": 1085805,
+    "routes_bview": 1085805,
+    "identical": 1085805,
+    "identical_pct": 100.0,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 4.0,
-    "apply_updates_run": 11.1,
-    "write": 10.3,
-    "save_state": 1.4,
-    "total": 92.6
+    "download_updates_self_check": 1.7,
+    "apply_updates_self_check": 6.8,
+    "load_bview": 153.6,
+    "download_updates_run": 1.8,
+    "apply_updates_run": 3.7,
+    "write": 14.9,
+    "save_state": 2.0,
+    "total": 339.9
   },
-  "generated_at": "2026-12-19T20:52:39+05:30",
+  "generated_at": "2026-12-19T21:56:50+05:30",
   "counts": {
-    "routes": 1085938,
+    "routes": 1085777,
     "routes_by_session": {
-      "203.119.104.1 (IPv4)": 1085938
+      "203.119.104.1 (IPv4)": 1085777
     },
-    "unique_raw_paths": 133852,
-    "unique_clean_paths": 124347,
+    "unique_raw_paths": 133811,
+    "unique_clean_paths": 124297,
     "origin_asns": 79444,
-    "adjacencies": 117978,
+    "adjacencies": 117950,
     "asns_with_observed_upstream": 80021,
-    "routes_with_any_flag": 617
+    "routes_with_any_flag": 613
   },
   "flags": {
     "as_set": {
@@ -77,8 +91,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 116,
-      "routes": 402
+      "paths": 114,
+      "routes": 398
     },
     "private": {
       "paths": 6,
@@ -104,20 +118,20 @@
   "path_length_by_routes": {
     "1": 7,
     "2": 11120,
-    "3": 89546,
-    "4": 279498,
-    "5": 415990,
-    "6": 215104,
-    "7": 61865,
-    "8": 9074,
-    "9": 2869,
-    "10": 786,
+    "3": 89626,
+    "4": 279968,
+    "5": 415627,
+    "6": 214874,
+    "7": 61916,
+    "8": 8947,
+    "9": 2829,
+    "10": 784,
     "11": 60,
     "12": 19
   },
   "files_bytes": {
-    "routes.tsv.gz": 10298121,
-    "paths.tsv.gz": 3488534,
-    "adjacency.tsv.gz": 611305
+    "routes.tsv.gz": 10301005,
+    "paths.tsv.gz": 3487364,
+    "adjacency.tsv.gz": 611146
   }
 }
