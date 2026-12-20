@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-20T09:45:00+05:30",
+  "as_of": "2026-12-20T10:45:00+05:30",
   "run": {
     "mode": "continue",
-    "reason": "saved state as of 2026-12-20 08:45 IST",
+    "reason": "saved state as of 2026-12-20 09:45 IST",
     "collector_sources": [
       "route-views.napafrica_AS37468",
       "route-views.napafrica_AS30844"
@@ -27,15 +27,15 @@
     "bview_routes": 1340357
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261220.0315.bz2",
-    "last_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261220.0400.bz2",
+    "first_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261220.0415.bz2",
+    "last_file": "https://archive.routeviews.org/route-views.napafrica/bgpdata/2026.12/UPDATES/updates.20261220.0500.bz2",
     "files": 4,
     "missing_files": [],
     "stats": {
-      "withdrawals": 1969,
-      "announce_duplicate": 10662,
-      "announce_new_prefix": 1792,
-      "announce_replace": 7715,
+      "withdrawals": 2489,
+      "announce_new_prefix": 2257,
+      "announce_replace": 9722,
+      "announce_duplicate": 39213,
       "files": 4
     },
     "applied": true
@@ -46,25 +46,25 @@
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 1.8,
-    "apply_updates_run": 6.1,
-    "write": 12.3,
-    "save_state": 2.0,
-    "total": 50.9
+    "download_updates_run": 5.1,
+    "apply_updates_run": 11.1,
+    "write": 10.8,
+    "save_state": 1.8,
+    "total": 54.7
   },
-  "generated_at": "2026-12-20T09:56:15+05:30",
+  "generated_at": "2026-12-20T10:56:15+05:30",
   "counts": {
-    "routes": 1340381,
+    "routes": 1340149,
     "routes_by_session": {
-      "196.60.8.215 (IPv4)": 1081933,
-      "2001:43f8:6d0::215 (IPv6)": 258448
+      "196.60.8.215 (IPv4)": 1081664,
+      "2001:43f8:6d0::215 (IPv6)": 258485
     },
-    "unique_raw_paths": 169525,
-    "unique_clean_paths": 155283,
-    "origin_asns": 86824,
-    "adjacencies": 134227,
-    "asns_with_observed_upstream": 87098,
-    "routes_with_any_flag": 1086
+    "unique_raw_paths": 169594,
+    "unique_clean_paths": 155348,
+    "origin_asns": 86944,
+    "adjacencies": 134320,
+    "asns_with_observed_upstream": 87218,
+    "routes_with_any_flag": 1085
   },
   "flags": {
     "as_set": {
@@ -76,8 +76,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 159,
-      "routes": 706
+      "paths": 158,
+      "routes": 705
     },
     "private": {
       "paths": 48,
@@ -102,21 +102,21 @@
   },
   "path_length_by_routes": {
     "1": 323,
-    "2": 103593,
-    "3": 546311,
-    "4": 484438,
-    "5": 163038,
-    "6": 32247,
-    "7": 7991,
-    "8": 2140,
-    "9": 271,
+    "2": 103592,
+    "3": 546321,
+    "4": 483994,
+    "5": 163291,
+    "6": 32182,
+    "7": 8018,
+    "8": 2130,
+    "9": 269,
     "10": 27,
     "11": 1,
     "26": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 12892150,
-    "paths.tsv.gz": 4275835,
-    "adjacency.tsv.gz": 725149
+    "routes.tsv.gz": 12892153,
+    "paths.tsv.gz": 4277122,
+    "adjacency.tsv.gz": 725479
   }
 }
