@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-21T04:00:00+05:30",
+  "as_of": "2026-12-21T05:30:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-21 03:45 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-21 05:30 IST",
     "collector_sources": [
       "route-views8_AS151704",
       "route-views8_AS174",
@@ -23,49 +23,57 @@
     "region": "Southern Asia",
     "feed": null,
     "collector_location": "Eugene, Oregon (multihop)",
-    "bview_url": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/RIBS/rib.20261220.1600.bz2",
-    "bview_time": "2026-12-20T21:30:00+05:30",
-    "bview_routes": 1370649
+    "bview_url": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/RIBS/rib.20261221.0000.bz2",
+    "bview_time": "2026-12-21T05:30:00+05:30",
+    "bview_routes": 1370880
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261220.2215.bz2",
-    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261220.2215.bz2",
-    "files": 1,
+    "first_file": null,
+    "last_file": null,
+    "files": 0,
     "missing_files": [],
-    "stats": {
-      "announce_replace": 8604,
-      "withdrawals": 931,
-      "announce_new_prefix": 1033,
-      "announce_duplicate": 99,
-      "files": 1
-    },
+    "stats": {},
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-20T21:30:00+05:30",
+    "compared_at": "2026-12-21T05:30:00+05:30",
+    "routes_built": 1370879,
+    "routes_bview": 1370880,
+    "identical": 1338694,
+    "identical_pct": 97.6522,
+    "only_in_built": 0,
+    "only_in_bview": 1,
+    "path_differs": 0,
+    "communities_differ": 32185
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 1.6,
-    "apply_updates_run": 1.0,
-    "write": 11.6,
-    "save_state": 1.8,
-    "total": 27.3
+    "download_updates_self_check": 4.3,
+    "apply_updates_self_check": 10.0,
+    "load_bview": 77.3,
+    "download_updates_run": 0.0,
+    "apply_updates_run": 0.0,
+    "write": 15.6,
+    "save_state": 2.3,
+    "total": 155.5
   },
-  "generated_at": "2026-12-21T04:04:23+05:30",
+  "generated_at": "2026-12-21T05:40:44+05:30",
   "counts": {
-    "routes": 1370914,
+    "routes": 1370880,
     "routes_by_session": {
-      "2a0b:4e07:1c00:2::1 (IPv6)": 269277,
-      "85.209.161.5 (IPv4)": 1101637
+      "2a0b:4e07:1c00:2::1 (IPv6)": 269272,
+      "85.209.161.5 (IPv4)": 1101608
     },
-    "unique_raw_paths": 187330,
-    "unique_clean_paths": 168355,
-    "origin_asns": 87054,
-    "adjacencies": 140132,
-    "asns_with_observed_upstream": 87329,
-    "routes_with_any_flag": 880
+    "unique_raw_paths": 187327,
+    "unique_clean_paths": 168344,
+    "origin_asns": 87041,
+    "adjacencies": 140108,
+    "asns_with_observed_upstream": 87315,
+    "routes_with_any_flag": 878
   },
   "flags": {
     "as_set": {
@@ -78,7 +86,7 @@
     },
     "loop": {
       "paths": 143,
-      "routes": 552
+      "routes": 550
     },
     "private": {
       "paths": 55,
@@ -104,22 +112,22 @@
   "path_length_by_routes": {
     "1": 28,
     "2": 23524,
-    "3": 172837,
-    "4": 493076,
-    "5": 472703,
-    "6": 160732,
-    "7": 38524,
-    "8": 5795,
-    "9": 3002,
-    "10": 648,
+    "3": 172805,
+    "4": 493010,
+    "5": 472736,
+    "6": 160824,
+    "7": 38436,
+    "8": 5817,
+    "9": 3008,
+    "10": 647,
     "11": 42,
     "12": 1,
     "26": 1,
     "49": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 15763660,
-    "paths.tsv.gz": 4858385,
-    "adjacency.tsv.gz": 745386
+    "routes.tsv.gz": 15663975,
+    "paths.tsv.gz": 4858322,
+    "adjacency.tsv.gz": 745299
   }
 }
