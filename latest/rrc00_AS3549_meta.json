@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-24T04:50:00+05:30",
+  "as_of": "2026-12-24T05:50:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-24 04:30 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-24 05:30 IST",
     "collector_sources": [
       "rrc00_AS7018",
       "rrc00_AS3549",
@@ -24,48 +24,62 @@
     "region": "Northern America",
     "feed": null,
     "collector_location": "Amsterdam (multihop)",
-    "bview_url": "https://data.ris.ripe.net/rrc00/2026.12/bview.20261223.1600.gz",
-    "bview_time": "2026-12-23T21:30:00+05:30",
-    "bview_routes": 1077407
+    "bview_url": "https://data.ris.ripe.net/rrc00/2026.12/bview.20261224.0000.gz",
+    "bview_time": "2026-12-24T05:30:00+05:30",
+    "bview_routes": 1077055
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261223.2300.gz",
-    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261223.2315.gz",
+    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261224.0000.gz",
+    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261224.0015.gz",
     "files": 4,
     "missing_files": [],
     "stats": {
-      "withdrawals": 656,
-      "announce_replace": 4066,
-      "announce_new_prefix": 686,
-      "announce_duplicate": 15,
+      "withdrawals": 740,
+      "announce_replace": 8229,
+      "announce_new_prefix": 801,
+      "announce_duplicate": 74,
       "files": 4
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-23T21:30:00+05:30",
+    "compared_at": "2026-12-24T05:30:00+05:30",
+    "routes_built": 1077055,
+    "routes_bview": 1077055,
+    "identical": 1077055,
+    "identical_pct": 100.0,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 2.0,
-    "apply_updates_run": 5.2,
-    "write": 13.8,
-    "save_state": 1.6,
-    "total": 74.5
+    "download_updates_self_check": 1.7,
+    "apply_updates_self_check": 8.2,
+    "load_bview": 164.3,
+    "download_updates_run": 1.6,
+    "apply_updates_run": 3.4,
+    "write": 17.4,
+    "save_state": 2.4,
+    "total": 308.5
   },
-  "generated_at": "2026-12-24T04:52:20+05:30",
+  "generated_at": "2026-12-24T05:56:13+05:30",
   "counts": {
-    "routes": 1077064,
+    "routes": 1077116,
     "routes_by_session": {
-      "208.51.134.248 (IPv4)": 1077064
+      "208.51.134.248 (IPv4)": 1077116
     },
-    "unique_raw_paths": 130769,
-    "unique_clean_paths": 120411,
-    "origin_asns": 79269,
-    "adjacencies": 116311,
-    "asns_with_observed_upstream": 79848,
-    "routes_with_any_flag": 579
+    "unique_raw_paths": 130787,
+    "unique_clean_paths": 120423,
+    "origin_asns": 79275,
+    "adjacencies": 116302,
+    "asns_with_observed_upstream": 79855,
+    "routes_with_any_flag": 578
   },
   "flags": {
     "as_set": {
@@ -77,8 +91,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 110,
-      "routes": 402
+      "paths": 109,
+      "routes": 401
     },
     "private": {
       "paths": 0,
@@ -104,19 +118,19 @@
   "path_length_by_routes": {
     "1": 722,
     "2": 2971,
-    "3": 169452,
-    "4": 490460,
-    "5": 324123,
-    "6": 74359,
-    "7": 11922,
-    "8": 2629,
-    "9": 310,
-    "10": 106,
+    "3": 169442,
+    "4": 490360,
+    "5": 324401,
+    "6": 74017,
+    "7": 11809,
+    "8": 2851,
+    "9": 410,
+    "10": 123,
     "11": 10
   },
   "files_bytes": {
-    "routes.tsv.gz": 15254243,
-    "paths.tsv.gz": 3367899,
-    "adjacency.tsv.gz": 600621
+    "routes.tsv.gz": 15251010,
+    "paths.tsv.gz": 3368068,
+    "adjacency.tsv.gz": 600599
   }
 }

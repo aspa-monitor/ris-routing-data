@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-24T04:50:00+05:30",
+  "as_of": "2026-12-24T05:50:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-24 04:30 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-24 05:30 IST",
     "collector_sources": [
       "rrc00_AS7018",
       "rrc00_AS3549",
@@ -24,48 +24,62 @@
     "region": "Australia and New Zealand",
     "feed": null,
     "collector_location": "Amsterdam (multihop)",
-    "bview_url": "https://data.ris.ripe.net/rrc00/2026.12/bview.20261223.1600.gz",
-    "bview_time": "2026-12-23T21:30:00+05:30",
-    "bview_routes": 1087490
+    "bview_url": "https://data.ris.ripe.net/rrc00/2026.12/bview.20261224.0000.gz",
+    "bview_time": "2026-12-24T05:30:00+05:30",
+    "bview_routes": 1087123
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261223.2300.gz",
-    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261223.2315.gz",
+    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261224.0000.gz",
+    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261224.0015.gz",
     "files": 4,
     "missing_files": [],
     "stats": {
-      "announce_duplicate": 1249,
-      "announce_replace": 7109,
-      "announce_new_prefix": 735,
-      "withdrawals": 611,
+      "announce_duplicate": 924,
+      "announce_replace": 2322,
+      "withdrawals": 354,
+      "announce_new_prefix": 329,
       "files": 4
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-23T21:30:00+05:30",
+    "compared_at": "2026-12-24T05:30:00+05:30",
+    "routes_built": 1087123,
+    "routes_bview": 1087123,
+    "identical": 1087123,
+    "identical_pct": 100.0,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 2.0,
-    "apply_updates_run": 5.2,
-    "write": 13.6,
-    "save_state": 1.5,
-    "total": 108.5
+    "download_updates_self_check": 1.7,
+    "apply_updates_self_check": 8.2,
+    "load_bview": 164.3,
+    "download_updates_run": 1.6,
+    "apply_updates_run": 3.4,
+    "write": 16.1,
+    "save_state": 2.2,
+    "total": 352.2
   },
-  "generated_at": "2026-12-24T04:52:54+05:30",
+  "generated_at": "2026-12-24T05:56:57+05:30",
   "counts": {
-    "routes": 1087201,
+    "routes": 1087098,
     "routes_by_session": {
-      "203.119.104.1 (IPv4)": 1087201
+      "203.119.104.1 (IPv4)": 1087098
     },
-    "unique_raw_paths": 133961,
-    "unique_clean_paths": 124434,
-    "origin_asns": 79458,
-    "adjacencies": 118028,
-    "asns_with_observed_upstream": 80037,
-    "routes_with_any_flag": 591
+    "unique_raw_paths": 133973,
+    "unique_clean_paths": 124452,
+    "origin_asns": 79463,
+    "adjacencies": 118030,
+    "asns_with_observed_upstream": 80042,
+    "routes_with_any_flag": 590
   },
   "flags": {
     "as_set": {
@@ -77,8 +91,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 111,
-      "routes": 379
+      "paths": 110,
+      "routes": 378
     },
     "private": {
       "paths": 6,
@@ -103,21 +117,21 @@
   },
   "path_length_by_routes": {
     "1": 8,
-    "2": 11131,
-    "3": 89664,
-    "4": 280759,
-    "5": 415517,
-    "6": 215409,
-    "7": 61878,
-    "8": 9170,
-    "9": 2846,
-    "10": 756,
-    "11": 58,
+    "2": 11130,
+    "3": 89689,
+    "4": 280781,
+    "5": 415563,
+    "6": 215447,
+    "7": 61820,
+    "8": 9012,
+    "9": 2815,
+    "10": 768,
+    "11": 60,
     "12": 5
   },
   "files_bytes": {
-    "routes.tsv.gz": 10404997,
-    "paths.tsv.gz": 3491587,
-    "adjacency.tsv.gz": 611386
+    "routes.tsv.gz": 10407220,
+    "paths.tsv.gz": 3491831,
+    "adjacency.tsv.gz": 611382
   }
 }
