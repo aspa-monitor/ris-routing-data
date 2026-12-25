@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-25T05:00:00+05:30",
+  "as_of": "2026-12-25T06:00:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-25 04:45 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-25 05:30 IST",
     "collector_sources": [
       "route-views8_AS151704",
       "route-views8_AS174",
@@ -22,47 +22,61 @@
     "region": "Northern America",
     "feed": null,
     "collector_location": "Eugene, Oregon (multihop)",
-    "bview_url": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/RIBS/rib.20261224.1600.bz2",
-    "bview_time": "2026-12-24T21:30:00+05:30",
-    "bview_routes": 1072428
+    "bview_url": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/RIBS/rib.20261225.0000.bz2",
+    "bview_time": "2026-12-25T05:30:00+05:30",
+    "bview_routes": 1072758
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261224.2315.bz2",
-    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261224.2315.bz2",
-    "files": 1,
+    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261225.0000.bz2",
+    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261225.0015.bz2",
+    "files": 2,
     "missing_files": [],
     "stats": {
-      "withdrawals": 289,
-      "announce_duplicate": 8347,
-      "announce_replace": 3672,
-      "announce_new_prefix": 268,
-      "files": 1
+      "withdrawals": 463,
+      "announce_duplicate": 18116,
+      "announce_replace": 4592,
+      "announce_new_prefix": 521,
+      "files": 2
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-24T21:30:00+05:30",
+    "compared_at": "2026-12-25T05:30:00+05:30",
+    "routes_built": 1072758,
+    "routes_bview": 1072758,
+    "identical": 1072757,
+    "identical_pct": 99.9999,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 1,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 2.2,
-    "apply_updates_run": 1.6,
-    "write": 11.7,
+    "download_updates_self_check": 1.7,
+    "apply_updates_self_check": 1.6,
+    "load_bview": 54.8,
+    "download_updates_run": 1.8,
+    "apply_updates_run": 1.7,
+    "write": 8.6,
     "save_state": 1.5,
-    "total": 52.0
+    "total": 120.9
   },
-  "generated_at": "2026-12-25T05:06:43+05:30",
+  "generated_at": "2026-12-25T06:06:14+05:30",
   "counts": {
-    "routes": 1072775,
+    "routes": 1072816,
     "routes_by_session": {
-      "149.6.36.21 (IPv4)": 1072775
+      "149.6.36.21 (IPv4)": 1072816
     },
-    "unique_raw_paths": 129048,
-    "unique_clean_paths": 118232,
-    "origin_asns": 79192,
-    "adjacencies": 115550,
-    "asns_with_observed_upstream": 79758,
+    "unique_raw_paths": 129033,
+    "unique_clean_paths": 118222,
+    "origin_asns": 79188,
+    "adjacencies": 115547,
+    "asns_with_observed_upstream": 79754,
     "routes_with_any_flag": 611
   },
   "flags": {
@@ -101,20 +115,20 @@
   },
   "path_length_by_routes": {
     "1": 1939,
-    "2": 207689,
-    "3": 488379,
-    "4": 282755,
-    "5": 75496,
-    "6": 11939,
-    "7": 3344,
+    "2": 207707,
+    "3": 488429,
+    "4": 282700,
+    "5": 75513,
+    "6": 11945,
+    "7": 3349,
     "8": 1070,
     "9": 152,
     "10": 11,
     "11": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 11352456,
-    "paths.tsv.gz": 3238298,
-    "adjacency.tsv.gz": 597537
+    "routes.tsv.gz": 11352671,
+    "paths.tsv.gz": 3237959,
+    "adjacency.tsv.gz": 597600
   }
 }
