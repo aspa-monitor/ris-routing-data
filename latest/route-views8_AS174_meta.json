@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-25T11:45:00+05:30",
+  "as_of": "2026-12-25T12:45:00+05:30",
   "run": {
     "mode": "continue",
     "reason": "saved state as of 2026-12-25 11:45 IST",
@@ -27,11 +27,17 @@
     "bview_routes": 1072758
   },
   "updates": {
-    "first_file": null,
-    "last_file": null,
-    "files": 0,
+    "first_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261225.0615.bz2",
+    "last_file": "https://archive.routeviews.org/route-views8/bgpdata/2026.12/UPDATES/updates.20261225.0700.bz2",
+    "files": 4,
     "missing_files": [],
-    "stats": {},
+    "stats": {
+      "withdrawals": 1109,
+      "announce_replace": 16464,
+      "announce_duplicate": 46841,
+      "announce_new_prefix": 1179,
+      "files": 4
+    },
     "applied": true
   },
   "self_check": null,
@@ -40,23 +46,23 @@
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 0.0,
-    "apply_updates_run": 0.0,
-    "write": 9.9,
-    "save_state": 1.5,
-    "total": 41.2
+    "download_updates_run": 3.0,
+    "apply_updates_run": 34.0,
+    "write": 8.4,
+    "save_state": 1.2,
+    "total": 75.1
   },
-  "generated_at": "2026-12-25T11:58:42+05:30",
+  "generated_at": "2026-12-25T12:57:35+05:30",
   "counts": {
-    "routes": 1072659,
+    "routes": 1072729,
     "routes_by_session": {
-      "149.6.36.21 (IPv4)": 1072659
+      "149.6.36.21 (IPv4)": 1072729
     },
-    "unique_raw_paths": 129019,
-    "unique_clean_paths": 118198,
-    "origin_asns": 79182,
-    "adjacencies": 115525,
-    "asns_with_observed_upstream": 79747,
+    "unique_raw_paths": 129015,
+    "unique_clean_paths": 118199,
+    "origin_asns": 79183,
+    "adjacencies": 115520,
+    "asns_with_observed_upstream": 79748,
     "routes_with_any_flag": 616
   },
   "flags": {
@@ -96,10 +102,10 @@
   "path_length_by_routes": {
     "1": 1939,
     "2": 207656,
-    "3": 488304,
-    "4": 282719,
-    "5": 75500,
-    "6": 11956,
+    "3": 488213,
+    "4": 282876,
+    "5": 75503,
+    "6": 11957,
     "7": 3348,
     "8": 1073,
     "9": 152,
@@ -107,8 +113,8 @@
     "11": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 11351724,
-    "paths.tsv.gz": 3237556,
-    "adjacency.tsv.gz": 597486
+    "routes.tsv.gz": 11353687,
+    "paths.tsv.gz": 3237363,
+    "adjacency.tsv.gz": 597417
   }
 }
