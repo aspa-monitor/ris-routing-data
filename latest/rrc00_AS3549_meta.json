@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-27T12:50:00+05:30",
+  "as_of": "2026-12-27T13:50:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2026-12-27 11:50 IST",
+    "mode": "fresh",
+    "reason": "new bview 2026-12-27 13:30 IST",
     "collector_sources": [
       "rrc00_AS7018",
       "rrc00_AS3549",
@@ -24,48 +24,62 @@
     "region": "Northern America",
     "feed": null,
     "collector_location": "Amsterdam (multihop)",
-    "bview_url": "https://data.ris.ripe.net/rrc00/2026.12/bview.20261227.0000.gz",
-    "bview_time": "2026-12-27T05:30:00+05:30",
-    "bview_routes": 1075061
+    "bview_url": "https://data.ris.ripe.net/rrc00/2026.12/bview.20261227.0800.gz",
+    "bview_time": "2026-12-27T13:30:00+05:30",
+    "bview_routes": 1076732
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261227.0620.gz",
-    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261227.0715.gz",
-    "files": 12,
+    "first_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261227.0800.gz",
+    "last_file": "https://data.ris.ripe.net/rrc00/2026.12/updates.20261227.0815.gz",
+    "files": 4,
     "missing_files": [],
     "stats": {
-      "withdrawals": 2320,
-      "announce_replace": 20104,
-      "announce_new_prefix": 2310,
-      "announce_duplicate": 484,
-      "files": 12
+      "withdrawals": 578,
+      "announce_replace": 5371,
+      "announce_new_prefix": 587,
+      "announce_duplicate": 174,
+      "files": 4
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2026-12-27T05:30:00+05:30",
+    "compared_at": "2026-12-27T13:30:00+05:30",
+    "routes_built": 1076732,
+    "routes_bview": 1076732,
+    "identical": 1076732,
+    "identical_pct": 100.0,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 4.7,
-    "apply_updates_run": 11.8,
-    "write": 12.4,
+    "download_updates_self_check": 1.6,
+    "apply_updates_self_check": 5.7,
+    "load_bview": 116.5,
+    "download_updates_run": 1.8,
+    "apply_updates_run": 3.5,
+    "write": 12.5,
     "save_state": 1.7,
-    "total": 80.9
+    "total": 254.1
   },
-  "generated_at": "2026-12-27T12:52:36+05:30",
+  "generated_at": "2026-12-27T13:55:30+05:30",
   "counts": {
-    "routes": 1076742,
+    "routes": 1076741,
     "routes_by_session": {
-      "208.51.134.248 (IPv4)": 1076742
+      "208.51.134.248 (IPv4)": 1076741
     },
-    "unique_raw_paths": 130884,
-    "unique_clean_paths": 120518,
-    "origin_asns": 79282,
-    "adjacencies": 116321,
-    "asns_with_observed_upstream": 79868,
-    "routes_with_any_flag": 594
+    "unique_raw_paths": 130882,
+    "unique_clean_paths": 120510,
+    "origin_asns": 79283,
+    "adjacencies": 116313,
+    "asns_with_observed_upstream": 79869,
+    "routes_with_any_flag": 593
   },
   "flags": {
     "as_set": {
@@ -77,8 +91,8 @@
       "routes": 0
     },
     "loop": {
-      "paths": 109,
-      "routes": 412
+      "paths": 108,
+      "routes": 411
     },
     "private": {
       "paths": 0,
@@ -104,19 +118,19 @@
   "path_length_by_routes": {
     "1": 722,
     "2": 3054,
-    "3": 169457,
-    "4": 491706,
-    "5": 322624,
-    "6": 73916,
-    "7": 12174,
-    "8": 2670,
-    "9": 305,
+    "3": 169459,
+    "4": 491667,
+    "5": 322541,
+    "6": 74020,
+    "7": 12178,
+    "8": 2679,
+    "9": 307,
     "10": 109,
     "11": 5
   },
   "files_bytes": {
-    "routes.tsv.gz": 15279692,
-    "paths.tsv.gz": 3370565,
-    "adjacency.tsv.gz": 600853
+    "routes.tsv.gz": 15278518,
+    "paths.tsv.gz": 3370503,
+    "adjacency.tsv.gz": 600889
   }
 }
