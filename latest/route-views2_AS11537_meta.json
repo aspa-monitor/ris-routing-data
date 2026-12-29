@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-29T16:45:00+05:30",
+  "as_of": "2026-12-29T17:45:00+05:30",
   "run": {
     "mode": "continue",
     "reason": "saved state as of 2026-12-29 16:45 IST",
@@ -25,11 +25,17 @@
     "bview_routes": 23845
   },
   "updates": {
-    "first_file": null,
-    "last_file": null,
-    "files": 0,
+    "first_file": "https://archive.routeviews.org/bgpdata/2026.12/UPDATES/updates.20261229.1115.bz2",
+    "last_file": "https://archive.routeviews.org/bgpdata/2026.12/UPDATES/updates.20261229.1200.bz2",
+    "files": 4,
     "missing_files": [],
-    "stats": {},
+    "stats": {
+      "announce_replace": 273,
+      "withdrawals": 276,
+      "announce_new_prefix": 276,
+      "announce_duplicate": 175,
+      "files": 4
+    },
     "applied": true
   },
   "self_check": null,
@@ -38,13 +44,13 @@
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 0.0,
-    "apply_updates_run": 0.0,
+    "download_updates_run": 0.5,
+    "apply_updates_run": 1.2,
     "write": 0.2,
     "save_state": 0.0,
-    "total": 1.5
+    "total": 2.4
   },
-  "generated_at": "2026-12-29T16:57:33+05:30",
+  "generated_at": "2026-12-29T17:58:28+05:30",
   "counts": {
     "routes": 23851,
     "routes_by_session": {
@@ -52,9 +58,9 @@
     },
     "unique_raw_paths": 2995,
     "unique_clean_paths": 2874,
-    "origin_asns": 2737,
+    "origin_asns": 2738,
     "adjacencies": 2931,
-    "asns_with_observed_upstream": 2789,
+    "asns_with_observed_upstream": 2790,
     "routes_with_any_flag": 56
   },
   "flags": {
@@ -93,17 +99,17 @@
   },
   "path_length_by_routes": {
     "1": 34,
-    "2": 6646,
-    "3": 10670,
-    "4": 5274,
-    "5": 1048,
+    "2": 6639,
+    "3": 10674,
+    "4": 5276,
+    "5": 1049,
     "6": 129,
     "7": 46,
     "8": 4
   },
   "files_bytes": {
-    "routes.tsv.gz": 274234,
-    "paths.tsv.gz": 72423,
-    "adjacency.tsv.gz": 16149
+    "routes.tsv.gz": 274308,
+    "paths.tsv.gz": 72425,
+    "adjacency.tsv.gz": 16156
   }
 }
