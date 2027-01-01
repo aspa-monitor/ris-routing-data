@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "as_of": "2027-01-01T12:50:00+05:30",
+  "as_of": "2027-01-01T13:50:00+05:30",
   "run": {
-    "mode": "continue",
-    "reason": "saved state as of 2027-01-01 11:50 IST",
+    "mode": "fresh",
+    "reason": "new bview 2027-01-01 13:30 IST",
     "collector_sources": [
       "rrc00_AS7018",
       "rrc00_AS3549",
@@ -24,47 +24,61 @@
     "region": "Australia and New Zealand",
     "feed": null,
     "collector_location": "Amsterdam (multihop)",
-    "bview_url": "https://data.ris.ripe.net/rrc00/2027.01/bview.20270101.0000.gz",
-    "bview_time": "2027-01-01T05:30:00+05:30",
-    "bview_routes": 1086795
+    "bview_url": "https://data.ris.ripe.net/rrc00/2027.01/bview.20270101.0800.gz",
+    "bview_time": "2027-01-01T13:30:00+05:30",
+    "bview_routes": 1086826
   },
   "updates": {
-    "first_file": "https://data.ris.ripe.net/rrc00/2027.01/updates.20270101.0620.gz",
-    "last_file": "https://data.ris.ripe.net/rrc00/2027.01/updates.20270101.0715.gz",
-    "files": 12,
+    "first_file": "https://data.ris.ripe.net/rrc00/2027.01/updates.20270101.0800.gz",
+    "last_file": "https://data.ris.ripe.net/rrc00/2027.01/updates.20270101.0815.gz",
+    "files": 4,
     "missing_files": [],
     "stats": {
-      "announce_replace": 5163,
-      "announce_duplicate": 2438,
-      "announce_new_prefix": 783,
-      "withdrawals": 837,
-      "files": 12
+      "announce_replace": 1293,
+      "withdrawals": 295,
+      "announce_duplicate": 496,
+      "announce_new_prefix": 353,
+      "files": 4
     },
     "applied": true
   },
-  "self_check": null,
+  "self_check": {
+    "previous_bview": "2027-01-01T05:30:00+05:30",
+    "compared_at": "2027-01-01T13:30:00+05:30",
+    "routes_built": 1086826,
+    "routes_bview": 1086826,
+    "identical": 1086826,
+    "identical_pct": 100.0,
+    "only_in_built": 0,
+    "only_in_bview": 0,
+    "path_differs": 0,
+    "communities_differ": 0
+  },
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_run": 3.4,
-    "apply_updates_run": 11.2,
-    "write": 13.9,
-    "save_state": 1.6,
-    "total": 117.4
+    "download_updates_self_check": 2.1,
+    "apply_updates_self_check": 4.1,
+    "load_bview": 103.7,
+    "download_updates_run": 2.4,
+    "apply_updates_run": 2.8,
+    "write": 10.7,
+    "save_state": 1.5,
+    "total": 248.8
   },
-  "generated_at": "2027-01-01T12:53:01+05:30",
+  "generated_at": "2027-01-01T13:55:13+05:30",
   "counts": {
-    "routes": 1086726,
+    "routes": 1086884,
     "routes_by_session": {
-      "203.119.104.1 (IPv4)": 1086726
+      "203.119.104.1 (IPv4)": 1086884
     },
-    "unique_raw_paths": 134146,
-    "unique_clean_paths": 124566,
-    "origin_asns": 79495,
-    "adjacencies": 118039,
-    "asns_with_observed_upstream": 80081,
+    "unique_raw_paths": 134165,
+    "unique_clean_paths": 124595,
+    "origin_asns": 79503,
+    "adjacencies": 118066,
+    "asns_with_observed_upstream": 80089,
     "routes_with_any_flag": 579
   },
   "flags": {
@@ -77,7 +91,7 @@
       "routes": 0
     },
     "loop": {
-      "paths": 116,
+      "paths": 113,
       "routes": 368
     },
     "private": {
@@ -104,21 +118,21 @@
   "path_length_by_routes": {
     "1": 8,
     "2": 11139,
-    "3": 89570,
-    "4": 280720,
-    "5": 415381,
-    "6": 214548,
-    "7": 62199,
-    "8": 9329,
-    "9": 2771,
-    "10": 853,
-    "11": 189,
+    "3": 89567,
+    "4": 280743,
+    "5": 415393,
+    "6": 214524,
+    "7": 62262,
+    "8": 9315,
+    "9": 2806,
+    "10": 917,
+    "11": 191,
     "12": 18,
     "14": 1
   },
   "files_bytes": {
-    "routes.tsv.gz": 10565889,
-    "paths.tsv.gz": 3495961,
-    "adjacency.tsv.gz": 611604
+    "routes.tsv.gz": 10567884,
+    "paths.tsv.gz": 3496613,
+    "adjacency.tsv.gz": 611736
   }
 }
