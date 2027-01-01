@@ -2,8 +2,8 @@
   "schema_version": 1,
   "as_of": "2027-01-01T06:15:00+05:30",
   "run": {
-    "mode": "fresh",
-    "reason": "new bview 2027-01-01 05:30 IST",
+    "mode": "continue",
+    "reason": "saved state as of 2027-01-01 06:15 IST",
     "collector_sources": [
       "route-views2_AS11537"
     ]
@@ -25,46 +25,26 @@
     "bview_routes": 23856
   },
   "updates": {
-    "first_file": "https://archive.routeviews.org/bgpdata/2027.01/UPDATES/updates.20270101.0000.bz2",
-    "last_file": "https://archive.routeviews.org/bgpdata/2027.01/UPDATES/updates.20270101.0030.bz2",
-    "files": 3,
+    "first_file": null,
+    "last_file": null,
+    "files": 0,
     "missing_files": [],
-    "stats": {
-      "announce_new_prefix": 151,
-      "announce_duplicate": 135,
-      "withdrawals": 147,
-      "announce_replace": 182,
-      "files": 3
-    },
+    "stats": {},
     "applied": true
   },
-  "self_check": {
-    "previous_bview": "2026-12-31T21:30:00+05:30",
-    "compared_at": "2027-01-01T05:30:00+05:30",
-    "routes_built": 23856,
-    "routes_bview": 23856,
-    "identical": 23856,
-    "identical_pct": 100.0,
-    "only_in_built": 0,
-    "only_in_bview": 0,
-    "path_differs": 0,
-    "communities_differ": 0
-  },
+  "self_check": null,
   "notes": [
     "BGP session resets are not detected: routes withdrawn while a session was down may linger until the next bview (at most 8 hours).",
     "load_bview, download_updates_* and apply_updates_* timings cover all collector_sources (one shared pass); write and save_state are for this source."
   ],
   "timing_seconds": {
-    "download_updates_self_check": 1.3,
-    "apply_updates_self_check": 0.9,
-    "load_bview": 38.5,
-    "download_updates_run": 1.3,
-    "apply_updates_run": 0.9,
+    "download_updates_run": 0.0,
+    "apply_updates_run": 0.0,
     "write": 0.2,
     "save_state": 0.0,
-    "total": 69.4
+    "total": 0.4
   },
-  "generated_at": "2027-01-01T06:18:58+05:30",
+  "generated_at": "2027-01-01T06:27:23+05:30",
   "counts": {
     "routes": 23860,
     "routes_by_session": {
